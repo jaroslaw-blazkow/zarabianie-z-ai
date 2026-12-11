@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 72 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 74 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 35 | [Zarabianie na pisaniu powieści internetowych z pomocą AI](ch0035.md) | przetłumaczony |
 | 36 | [Zarabianie na usługach randkowych, które usuwają asymetrię informacji](ch0036.md) | przetłumaczony |
 | 37 | [Zarabianie na usługach pogrzebowych dla zwierząt](ch0037.md) | przetłumaczony |
-| 38 | Zarabianie na usługach towarzyszenia na miejscu | w kolejce |
+| 38 | [Zarabianie na usługach towarzyszenia na miejscu](ch0038.md) | przetłumaczony |
 | 39 | Zarabianie na towarzyszeniu pacjentom w szpitalu | w kolejce |
 | 40 | [Zarabianie na wsparciu w szukaniu pracy](ch0040.md) | przetłumaczony |
 | 41 | [Zarabianie na usługach contentowych dla startupów](ch0041.md) | przetłumaczony |
@@ -73,7 +73,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 70 | [Jak zarabiać na SDK sieci reklamowej: od startu do retencji](ch0070.md) | przetłumaczony |
 | 71 | [Jak programista może zarabiać na bazie danych open source](ch0071.md) | przetłumaczony |
 | 72 | [Nowa droga programisty: zarabianie na usługach agentów AI](ch0072.md) | przetłumaczony |
-| 73 | Jak programista może zarabiać na testach bezpieczeństwa | w kolejce |
+| 73 | [Jak programista może zarabiać na testach bezpieczeństwa](ch0073.md) | przetłumaczony |
 | 74 | [Zarabianie na serwisie informacji finansowych](ch0074.md) | przetłumaczony |
 | 75 | [Zarabianie na serwisie informacji finansowych (wersja 2)](ch0075.md) | przetłumaczony |
 | 76 | [Jak programista może zarabiać na imporcie towarów z Japonii](ch0076.md) | przetłumaczony |
