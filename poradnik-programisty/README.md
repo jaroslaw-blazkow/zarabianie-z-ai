@@ -1,16 +1,16 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 4 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 11 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
-| 1 | Wstęp: porzuć „myślenie technika”, zacznij myśleć jak przedsiębiorca | w kolejce |
-| 2 | Zarabianie przez maksymalne zwiększenie wartości godziny pracy | w kolejce |
-| 3 | Zarabianie przez zamianę umiejętności technicznych w produkt i tani „koło zamachowe” wzrostu | w kolejce |
-| 4 | Zarabianie przez skalowalne aktywa i precyzyjne zarządzanie | w kolejce |
-| 5 | Zarabianie przez budowę aktywów cyfrowych z dźwignią kodu | w kolejce |
-| 6 | Zarabianie przez „szczupły” model aktywów o wysokiej skuteczności | w kolejce |
-| 7 | Zarabianie przez komercjalizację umiejętności technicznych | w kolejce |
+| 1 | [Wstęp: porzuć „myślenie technika”, zacznij myśleć jak przedsiębiorca](ch0001.md) | przetłumaczony |
+| 2 | [Zarabianie przez maksymalne zwiększenie wartości godziny pracy](ch0002.md) | przetłumaczony |
+| 3 | [Zarabianie przez zamianę umiejętności technicznych w produkt i tani „koło zamachowe” wzrostu](ch0003.md) | przetłumaczony |
+| 4 | [Zarabianie przez skalowalne aktywa i precyzyjne zarządzanie](ch0004.md) | przetłumaczony |
+| 5 | [Zarabianie przez budowę aktywów cyfrowych z dźwignią kodu](ch0005.md) | przetłumaczony |
+| 6 | [Zarabianie przez „szczupły” model aktywów o wysokiej skuteczności](ch0006.md) | przetłumaczony |
+| 7 | [Zarabianie przez komercjalizację umiejętności technicznych](ch0007.md) | przetłumaczony |
 | 8 | Zarabianie na doradztwie zawodowym i poprawianiu CV | w kolejce |
 | 9 | Zarabianie na sieci wirtualnych postaci AI i tanim ruchu | w kolejce |
 | 10 | Zarabianie na płatnej społeczności niszowej | w kolejce |
