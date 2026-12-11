@@ -1,0 +1,450 @@
+# Poradnik dodatkowego dochodu dla programistów
+
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 4 z 444.
+
+| Nr | Tytuł | Status |
+| --- | --- | --- |
+| 1 | Wstęp: porzuć „myślenie technika”, zacznij myśleć jak przedsiębiorca | w kolejce |
+| 2 | Zarabianie przez maksymalne zwiększenie wartości godziny pracy | w kolejce |
+| 3 | Zarabianie przez zamianę umiejętności technicznych w produkt i tani „koło zamachowe” wzrostu | w kolejce |
+| 4 | Zarabianie przez skalowalne aktywa i precyzyjne zarządzanie | w kolejce |
+| 5 | Zarabianie przez budowę aktywów cyfrowych z dźwignią kodu | w kolejce |
+| 6 | Zarabianie przez „szczupły” model aktywów o wysokiej skuteczności | w kolejce |
+| 7 | Zarabianie przez komercjalizację umiejętności technicznych | w kolejce |
+| 8 | Zarabianie na doradztwie zawodowym i poprawianiu CV | w kolejce |
+| 9 | Zarabianie na sieci wirtualnych postaci AI i tanim ruchu | w kolejce |
+| 10 | Zarabianie na płatnej społeczności niszowej | w kolejce |
+| 11 | Zarabianie na sprzedaży wartościowej wiedzy | w kolejce |
+| 14 | Zarabianie na systemie usług eksperckich o wysokiej cenie | w kolejce |
+| 15 | Zarabianie na płatnych aplikacjach w sklepach z aplikacjami | w kolejce |
+| 16 | Zarabianie na sprzedaży kodu jako aktywa | w kolejce |
+| 17 | Zarabianie na oprogramowaniu w subskrypcji | w kolejce |
+| 18 | Zarabianie na pośredniku (proxy) do API dużych modeli językowych | w kolejce |
+| 19 | Zarabianie na całodobowej sprzedaży przez wirtualnego prezentera (Bilibili) | w kolejce |
+| 20 | Zarabianie na cyfryzacji tradycyjnych fabryk wychodzących na rynki zagraniczne | w kolejce |
+| 21 | Zarabianie na marketingu afiliacyjnym opartym na wiedzy technicznej | w kolejce |
+| 22 | Zarabianie na podnajmie i precyzyjnym prowadzeniu apartamentów krótkoterminowych | w kolejce |
+| 23 | Zarabianie na niszowym katalogu narzędzi AI | w kolejce |
+| 24 | Zarabianie na precyzyjnie prowadzonym własnym sklepie internetowym | w kolejce |
+| 25 | Zarabianie na usługach API | w kolejce |
+| 26 | Zarabianie na lokalnych szkoleniach stacjonarnych | w kolejce |
+| 27 | Zarabianie na licencjonowaniu niszowych gier z Japonii i Korei z pełną lokalizacją | w kolejce |
+| 28 | Zarabianie na małej agencji twórców w niszy | w kolejce |
+| 29 | Zarabianie na sprzedaży podczas transmisji na żywo | w kolejce |
+| 30 | Zarabianie na blogu o ruchach kadrowych w dużych firmach technologicznych | w kolejce |
+| 31 | Zarabianie na tanich serialach AI generowanych z obrazów | w kolejce |
+| 32 | Zarabianie na krótkich serialach z AI tekst-wideo | w kolejce |
+| 33 | Zarabianie na zautomatyzowanym podcaście AI | w kolejce |
+| 34 | Zarabianie na SDK i oprogramowaniu pośredniczącym dla dużych modeli | w kolejce |
+| 35 | Zarabianie na pisaniu powieści internetowych z pomocą AI | w kolejce |
+| 36 | Zarabianie na usługach randkowych, które usuwają asymetrię informacji | w kolejce |
+| 37 | Zarabianie na usługach pogrzebowych dla zwierząt | w kolejce |
+| 38 | Zarabianie na usługach towarzyszenia na miejscu | w kolejce |
+| 39 | Zarabianie na towarzyszeniu pacjentom w szpitalu | w kolejce |
+| 40 | Zarabianie na wsparciu w szukaniu pracy | w kolejce |
+| 41 | Zarabianie na usługach contentowych dla startupów | w kolejce |
+| 42 | Zarabianie na ruchu do usług finansowych | w kolejce |
+| 43 | Zarabianie na tworzeniu stron mobilnych na zlecenie | w kolejce |
+| 45 | Zarabianie na sklepie bez magazynu (dropshipping) | w kolejce |
+| 46 | Zarabianie na precyzyjnie prowadzonym sklepie z kolekcjonerskimi zabawkami | w kolejce |
+| 47 | Zarabianie na usługach giełdowych i finansowych: tani start i powtarzalna sprzedaż | w kolejce |
+| 48 | Zarabianie na niszowym produkcie SaaS | w kolejce |
+| 49 | Zarabianie na niszowym SaaS dla działów HR | w kolejce |
+| 50 | Zarabianie na branżowym SaaS typu ERP | w kolejce |
+| 51 | Zarabianie na niszowym rankingu narzędzi AI | w kolejce |
+| 52 | Zarabianie na kompleksowej organizacji konferencji | w kolejce |
+| 53 | Zarabianie na niszowej aplikacji AI do wsparcia emocjonalnego | w kolejce |
+| 54 | Zarabianie na odsprzedaży chmury i usługach technicznych | w kolejce |
+| 55 | Zarabianie na budowie sklepów internetowych dla małych firm | w kolejce |
+| 56 | Zarabianie na usługach psychologicznych | w kolejce |
+| 57 | Zarabianie na niszowej społeczności i usługach dla osób LGBT | w kolejce |
+| 58 | Zarabianie na tworzeniu gier niezależnych | w kolejce |
+| 59 | Zarabianie na aplikacji do notatek z podróży | w kolejce |
+| 60 | Zarabianie na niszowym serwisie streamingowym | w kolejce |
+| 61 | Zarabianie na tanich mini-grach | w kolejce |
+| 62 (f) | Zarabianie na niszowych mini-aplikacjach | w kolejce |
+| 63 | Kawiarnia dla cyfrowych nomadów: model zarobku i tanie prowadzenie | w kolejce |
+| 64 | Jak programista może zarabiać na sprzedaży przez krótkie wideo: od treści do monetyzacji | w kolejce |
+| 65 | Jak programista może zarabiać na usługach infrastruktury Web3 | w kolejce |
+| 66 | Jak programista może zarabiać na narzędziach open source | w kolejce |
+| 67 | Jak programista może zarabiać na platformie DevOps | w kolejce |
+| 68 | Usługi infrastruktury dla gier: obiecujący dodatkowy dochód programisty | w kolejce |
+| 69 | Jak zarabiać na platformie łączącej twórców z reklamodawcami | w kolejce |
+| 70 | Jak zarabiać na SDK sieci reklamowej: od startu do retencji | w kolejce |
+| 71 | Jak programista może zarabiać na bazie danych open source | w kolejce |
+| 72 | Nowa droga programisty: zarabianie na usługach agentów AI | w kolejce |
+| 73 | Jak programista może zarabiać na testach bezpieczeństwa | w kolejce |
+| 74 | Zarabianie na serwisie informacji finansowych | w kolejce |
+| 75 | Zarabianie na serwisie informacji finansowych (wersja 2) | w kolejce |
+| 76 | Jak programista może zarabiać na imporcie towarów z Japonii | w kolejce |
+| 77 | Jak programista może zarabiać na imporcie towarów z Korei | w kolejce |
+| 78 | Jak zarabiać na imporcie towarów z Australii | w kolejce |
+| 79 | Jak programista może zarabiać na platformie z mieszkaniami na wynajem | w kolejce |
+| 80 | Dodatkowy dochód programisty: platforma pracy dorywczej | w kolejce |
+| 81 | Jak zarabiać na biurze rachunkowym | w kolejce |
+| 82 | Jak zarabiać na darmowej platformie z powieściami | w kolejce |
+| 83 | Pensjonat przy atrakcji turystycznej: od startu do stabilnego zysku | w kolejce |
+| 84 | Franczyza herbaciarni (bubble tea): tani zysk i wysoka retencja | w kolejce |
+| 85 | Jak stabilnie zarabiać na sieci restauracji: od jednego lokalu do sieci | w kolejce |
+| 86 | Kampanie reklamowe dla mini-gier: od zera do zarobku | w kolejce |
+| 87 | Kampanie reklamowe dla mini-aplikacji: tani dodatkowy dochód programisty | w kolejce |
+| 88 | Łączenie firm ze studentami: dodatkowy dochód z niskim progiem wejścia | w kolejce |
+| 89 | Zarabianie na produkcji filmów: tani start dla początkujących | w kolejce |
+| 90 | Zarabianie na produkcji muzyki: od startu do wysokiej retencji | w kolejce |
+| 91 | Platforma łącząca trenerów personalnych z klientami | w kolejce |
+| 92 | Jak legalnie zarabiać na platformie drobnych pożyczek | w kolejce |
+| 93 | Jak zarabiać na platformie handlu rzeczami używanymi | w kolejce |
+| 94 | Zarabianie na katalogu stron i odsprzedaży ruchu | w kolejce |
+| 95 | Dodatkowy dochód programisty: ranking wzrostu stron AI | w kolejce |
+| 96 | Kojarzenie startupów z inwestorami: logika zarobku i praktyka | w kolejce |
+| 97 | Dodatkowy dochód programisty: prowadzenie kampanii w Google i na Facebooku | w kolejce |
+| 98 | Zarabianie na pozyskiwaniu rejestracji dla reklamodawców | w kolejce |
+| 99 | Jak zarabiać na „boostingu” w grach (granie na zlecenie) | w kolejce |
+| 100 | Jak programista może zarabiać na inwestowaniu w krótkie seriale | w kolejce |
+| 101 | Niezależne mini-gry: od podstaw do zysku | w kolejce |
+| 102 | Prowadzenie kampanii reklamowych za granicą: lekki biznes i pozyskiwanie klientów | w kolejce |
+| 103 | Jak od zera zbudować markę w stylu anime i na niej zarabiać | w kolejce |
+| 104 | Interaktywne opowieści: od pisania do monetyzacji treści | w kolejce |
+| 105 | Omijając gigantów: niszowe komunikatory | w kolejce |
+| 106 | Discord: tanie budowanie wartościowej społeczności | w kolejce |
+| 107 | Dodatkowy dochód za granicą: jak zarabiać na Reddicie na wiedzy eksperckiej | w kolejce |
+| 108 | Zarządzanie współczesną świątynią: od miejsca kultury do trwałej działalności | w kolejce |
+| 109 | Zarabianie w podróży: kanał podróżniczy na YouTube | w kolejce |
+| 110 | Zarabianie głosem: dochodowy podcast od zera | w kolejce |
+| 111 | Jak zarabiać na transmisjach na żywo na Xiaohongshu (i podobnych platformach) | w kolejce |
+| 112 | Agencja transmisji grupowych: od amatorów do profesjonalnego zespołu | w kolejce |
+| 113 | Sojusz twórców: ekosystem o wysokiej monetyzacji od zera | w kolejce |
+| 114 | Sprzedaż biletów lotniczych i podróży: jak wykorzystać przewagę informacyjną | w kolejce |
+| 115 | Handel z Bliskim Wschodem: od wyboru produktów do stałych klientów | w kolejce |
+| 116 | Ilustrator w stylu anime: od startu do stabilnych przychodów | w kolejce |
+| 117 | Zarabianie na naklejkach i emotkach: od startu do własnej społeczności | w kolejce |
+| 118 | Biznes „sprzedaży łopat”: dochodowe narzędzie dla twórców treści | w kolejce |
+| 119 | Giełda chińska (akcje A): przewaga informacyjna i przewaga oczekiwań | w kolejce |
+| 120 | AIGC: społeczność do udostępniania obrazów, która zarabia | w kolejce |
+| 121 | Dochodowa społeczność z obrazami AI od zera | w kolejce |
+| 122 | Odsprzedaż usług chmurowych: od startu do wysokiej retencji | w kolejce |
+| 123 | Kursy przygotowujące do egzaminów: od zera do zarabiania na wiedzy | w kolejce |
+| 124 | Biuro rachunkowe: tani start, pozyskiwanie klientów i wysoka retencja | w kolejce |
+| 125 | Stacjonarny klub gier planszowych: przewaga dzięki technologii | w kolejce |
+| 126 | Agencja reklamowa bez dużych nakładów: „kopalnia złota” programisty | w kolejce |
+| 127 | Pierwszy krok do życia cyfrowego nomady: drogie, indywidualne plany podróży | w kolejce |
+| 128 | Biznes edukacyjny programisty: pośrednictwo korepetytorów z IT i matematyki | w kolejce |
+| 129 | Sesje zdjęciowe wizerunkowe dla konkretnych zawodów | w kolejce |
+| 130 | Prezenty dla geeków i kreatywne opakowania na zamówienie | w kolejce |
+| 131 | Opieka nad zwierzętami w domu klienta z monitoringiem | w kolejce |
+| 132 | Rośliny do biur w subskrypcji i dostawy kwiatów | w kolejce |
+| 133 | Koszulki i gadżety z grafiką dla wąskich grup odbiorców | w kolejce |
+| 134 | Ozdoby z elektroodpadów w stylu cyberpunk na zamówienie | w kolejce |
+| 136 | Płatna subskrypcja zaawansowanych kursów technicznych | w kolejce |
+| 137 | Angielski techniczny dla programistów: zajęcia indywidualne | w kolejce |
+| 138 | Intensywny kurs programowania dla zupełnie początkujących | w kolejce |
+| 139 | Marka osobista: głęboki blog techniczny i płatne kolumny | w kolejce |
+| 140 (f) | Podcast techniczny i wywiady branżowe jako aktywo | w kolejce |
+| 141 | Niszowa społeczność techniczna i płatne grupy | w kolejce |
+| 142 | Licencjonowanie komponentów kodu i szablonów do użytku komercyjnego | w kolejce |
+| 143 | Domeny o wysokiej wartości i arbitraż aktywów wirtualnych | w kolejce |
+| 144 | Marketing afiliacyjny w IT i polecanie SaaS | w kolejce |
+| 145 | Wirtualny asystent oparty na AI jako usługa | w kolejce |
+| 146 | Analiza danych biznesowych dla małych i średnich firm | w kolejce |
+| 147 | Etyczny hacking (bug bounty) i zabezpieczanie małych firm | w kolejce |
+| 148 | Projekty i montaż inteligentnego domu | w kolejce |
+| 149 | Spersonalizowane plany zdrowotne na podstawie danych z urządzeń | w kolejce |
+| 150 | Organizacja płatnych spotkań i webinarów technicznych | w kolejce |
+| 151 | Odsprzedaż rzadkich książek technicznych i notatek cyfrowych | w kolejce |
+| 152 | Wynajem inteligentnych zabawek edukacyjnych i zajęcia z technologii | w kolejce |
+| 153 | Druk 3D na zamówienie i akcesoria na biurko dla geeków | w kolejce |
+| 154 | Monitoring formaldehydu i optymalizacja środowiska w domu | w kolejce |
+| 155 | Zakupy na zlecenie i „łapanie” trudno dostępnych zasobów w niszach | w kolejce |
+| 156 | Korekta zachowań zwierząt i instalacja inteligentnych karmników | w kolejce |
+| 157 | Pozyskiwanie klientów dla pralni luksusowych butów i torebek | w kolejce |
+| 158 | Organizacja wydarzeń i cyfrowa obsługa procesów | w kolejce |
+| 159 | Doradztwo modowe na podstawie danych o sylwetce i przymierzalnia 3D | w kolejce |
+| 160 | System nauki z AI i indywidualne ścieżki poprawy wyników | w kolejce |
+| 161 | Inteligentny dom i zdalna opieka dla osób starszych | w kolejce |
+| 162 | Dostawy z kontrolą temperatury dla drogiej żywności i leków | w kolejce |
+| 163 | Konfiguracja i serwis robotów sprzątających w domach geeków | w kolejce |
+| 164 | Ubezpieczone dostawy lokalne elektroniki i cennych przedmiotów | w kolejce |
+| 165 | Automatyczne jadłospisy dla osób na redukcji i wybranych grup | w kolejce |
+| 166 | Subskrypcja wysokiej jakości herbaty do biur | w kolejce |
+| 167 | Zestawy posiłków o niskim indeksie glikemicznym dla zapracowanych | w kolejce |
+| 168 | Dobór napojów w puszkach do środowisk pracy umysłowej | w kolejce |
+| 169 | Subskrypcyjny podcast dla geeków | w kolejce |
+| 170 | Praktyczny kurs angielskiego technicznego dla programistów | w kolejce |
+| 171 | Powieści dla odbiorców technicznych i budowa marki literackiej | w kolejce |
+| 172 | Składanie stacji roboczych do AI, uczenia maszynowego i projektowania | w kolejce |
+| 173 | Naprawa cennej elektroniki i informatyka śledcza | w kolejce |
+| 174 | Klub gier planszowych dla geeków z automatyzacją i wysoką retencją | w kolejce |
+| 175 | Gry fabularne typu „murder mystery” z mieszaną rzeczywistością | w kolejce |
+| 176 | Cyfryzacja szkół tańca i zajęć artystycznych dla dzieci | w kolejce |
+| 177 | Płatna społeczność techniczna dla zamożnych odbiorców | w kolejce |
+| 178 | Prowadzenie sklepów internetowych na zlecenie w oparciu o dane | w kolejce |
+| 179 | Społeczność o agentach AI i dużych modelach w biznesie | w kolejce |
+| 180 | Organizacja branżowych szczytów technologicznych i rad prezesów | w kolejce |
+| 181 | Silnik reklamy programmatic z kreacjami AI | w kolejce |
+| 182 | Automatyzacja wiz dla cyfrowych nomadów i zgodność z przepisami | w kolejce |
+| 183 | Usługi wizowe dla talentów AI i specjalistów technicznych | w kolejce |
+| 184 | Usługi rekrutacji na studia zagraniczne z automatyzacją dokumentów AI | w kolejce |
+| 185 | Doradztwo cyfrowe i CTO na część etatu (Fractional CTO) dla MŚP | w kolejce |
+| 186 | Automatyzacja LaTeX i dopracowanie artykułów naukowych | w kolejce |
+| 187 | Platforma wykrywania treści AI i śledzenia znaków wodnych | w kolejce |
+| 188 | Arbitraż prywatnej mocy obliczeniowej GPU (DePIN i serverless) | w kolejce |
+| 189 | Zarządzanie domenami z prognozą nowych trendów przez AI | w kolejce |
+| 190 | Hub integracji API i kojarzenia firm B2B w branżach | w kolejce |
+| 191 | Bot do automatycznego porównywania cen i arbitrażu | w kolejce |
+| 192 | SaaS do zakupów grupowych w sąsiedztwie | w kolejce |
+| 193 | Eksport towarów przez TikTok z tłumaczeniem AI | w kolejce |
+| 194 | Platforma importu drogich i rzadkich towarów | w kolejce |
+| 195 | Import suplementów i sprzętu medycznego z analizą składu | w kolejce |
+| 196 | System przyciągania klientów do sklepów stacjonarnych (O2O) z danymi lokalizacyjnymi | w kolejce |
+| 197 | Badania branżowe z monitoringiem opinii (NLP) i raportami AI | w kolejce |
+| 198 | Współinwestowanie w startupy na podstawie audytu kodu | w kolejce |
+| 199 | Lekki SaaS typu lakehouse i automatyczne ETL dla MŚP | w kolejce |
+| 200 | SaaS do realistycznych zdjęć produktów (3D Gaussian Splatting i AI) | w kolejce |
+| 201 | Platforma crowdsourcingu oznaczeń eksperckich do RLHF | w kolejce |
+| 202 | Zarządzana baza wektorowa dla RAG | w kolejce |
+| 203 | Platforma współpracy dla doświadczonych specjalistów i CTO na część etatu | w kolejce |
+| 204 | Audyt strategii cyfrowej dla MŚP z agentami AI | w kolejce |
+| 205 | Silnik licytacji reklam w czasie rzeczywistym (RTB) z uczeniem ze wzmocnieniem | w kolejce |
+| 206 | Monitoring nastrojów konsumentów w branży z analizą semantyczną | w kolejce |
+| 207 | Biżuteria generatywna i dzieła sztuki z AI i druku 3D | w kolejce |
+| 208 | Przejrzysta platforma logistyki międzynarodowej z agregacją API | w kolejce |
+| 209 | Zarządzanie logistyką z wieloma agentami i optymalizacją tras | w kolejce |
+| 210 | Odzyskiwanie danych w czystym laboratorium i naprawa na poziomie układów | w kolejce |
+| 211 | Zarządzanie majątkiem oparte na danych i strategiach ilościowych | w kolejce |
+| 212 | Prowadzenie marek D2C w architekturze headless commerce | w kolejce |
+| 213 | Osobisty asystent zakupowy AI z danymi z wielu platform | w kolejce |
+| 214 | Automatyczna produkcja krótkich wideo z wieloma agentami AI | w kolejce |
+| 215 | Całodobowa sprzedaż na żywo z cyfrowym człowiekiem | w kolejce |
+| 216 | Audyt smart kontraktów i LegalTech dla Web3 | w kolejce |
+| 217 | Radar talentów technicznych z dopasowaniem przez LLM | w kolejce |
+| 218 | Zarządzanie majątkiem oparte na danych (wersja 2) | w kolejce |
+| 219 | Parametryczne projektowanie budynków (generative design, BIM) | w kolejce |
+| 220 | Marketing jako kod: automatyzacja wzrostu marki | w kolejce |
+| 221 | Prognozowanie arbitrażu cenowego w handlu międzynarodowym | w kolejce |
+| 222 | Automatyzacja zakupów mediowych i weryfikacja konwersji influencerów | w kolejce |
+| 223 | Pozyskiwanie klientów z reklam w wyszukiwarce z pomocą AI | w kolejce |
+| 224 | Protokół P2P do wymiany wartości na smart kontraktach | w kolejce |
+| 225 | Pozyskiwanie klientów jak handel algorytmiczny | w kolejce |
+| 226 | Własna platforma DSP dla reklamy programmatic w branży | w kolejce |
+| 227 | Platforma SSP z dynamicznym ustalaniem cen ruchu | w kolejce |
+| 228 | Zaufana wymiana danych: dowody z wiedzą zerową i uczenie federacyjne | w kolejce |
+| 229 | Platforma CDP i automatyzacja marketingu do własnej bazy klientów | w kolejce |
+| 230 | Silnik wzrostu ASO z monitoringiem algorytmów App Store | w kolejce |
+| 231 | Od licytacji w czasie rzeczywistym do automatycznych kampanii AI | w kolejce |
+| 232 | Od agencji reklamowej do agencji marketingowej opartej na API | w kolejce |
+| 233 | Protokół dostaw z gwarancją na dowodach z wiedzą zerową i smart kontraktach | w kolejce |
+| 234 | Zaawansowana ochrona przed botami oparta na biometrii behawioralnej | w kolejce |
+| 235 | Od skanera statycznego do silnika automatycznych poprawek z LLM | w kolejce |
+| 236 | Platforma e-sportowa z obliczeniami brzegowymi i szyfrowaniem | w kolejce |
+| 237 | Wirtualne studio fotograficzne w chmurze (SAM + SDXL) | w kolejce |
+| 238 | Fabryka wirtualnych idoli AI z RAG i analizą emocji | w kolejce |
+| 239 | Od narzędzi bezpieczeństwa do SaaS „aktywnej obrony” | w kolejce |
+| 240 | Wydajny WAF na eBPF i obliczeniach brzegowych | w kolejce |
+| 241 | Architektura SASE typu zero trust na Wasm | w kolejce |
+| 242 | Zdecentralizowana platforma ruchu dla fanów anime | w kolejce |
+| 243 | Od kolekcji cyfrowych do marek fizyczno-cyfrowych (phygital) | w kolejce |
+| 244 | Układy AI na brzegu sieci (YOLO, kwantyzacja na NPU) | w kolejce |
+| 245 | Strojenie wydajności koparek kryptowalut z AI | w kolejce |
+| 246 | Silnik alfa do handlu ilościowego (rachunek stochastyczny, HFT) | w kolejce |
+| 247 | Silnik arbitrażu z eksploracją danych i API łańcuchów dostaw | w kolejce |
+| 248 | Programowa dystrybucja krótkich seriali w modelu CPS | w kolejce |
+| 249 | Od transmisji na żywo do „cyfrowej siły roboczej” AI | w kolejce |
+| 250 | Zdecentralizowana bramka e-commerce oparta na zainteresowaniach | w kolejce |
+| 251 | Analiza ruchu i zachowań w centrach handlowych (YOLOv10) | w kolejce |
+| 252 | Zautomatyzowana fabryka treści dla twórców | w kolejce |
+| 253 | Przewidywanie klikalności reklam (CTR) modelem ViT | w kolejce |
+| 254 | Wywiad o zagrożeniach na grafowej bazie danych | w kolejce |
+| 255 | Interaktywna powieść bez końca z RAG i agentami | w kolejce |
+| 256 | Galeria tapet o wysokiej estetyce (LAION-Aesthetics) | w kolejce |
+| 257 | Platforma komponentów UI typu „projekt to kod” | w kolejce |
+| 258 | Dynamiczne tapety pulpitu dla geeków (WebGL, shadery) | w kolejce |
+| 259 | Projektowanie i dystrybucja ikon z wektoryzacją AI | w kolejce |
+| 260 | Silnik SEO oparty na encjach i grafie wiedzy | w kolejce |
+| 261 | Precyzyjne rolnictwo z obrazowaniem hiperspektralnym i AI | w kolejce |
+| 262 | Pokazy dronów oparte na inteligencji roju | w kolejce |
+| 263 | Dynamiczna platforma handlowa (headless commerce i RL) | w kolejce |
+| 264 | Dane syntetyczne jako usługa (GAN i modele dyfuzyjne) | w kolejce |
+| 265 | Protokół inwestycji w startupy z reputacją on-chain | w kolejce |
+| 266 | Wieloczynnikowy silnik alfa dla rynku akcji | w kolejce |
+| 267 | Wycena obligacji i zarządzanie ryzykiem (sieci grafowe czasoprzestrzenne) | w kolejce |
+| 268 | Agent handlu wysokiej częstotliwości na kontraktach terminowych | w kolejce |
+| 269 | System zapobiegania włamaniom na eBPF | w kolejce |
+| 270 | Asystent bezpieczeństwa SOAR z LLM | w kolejce |
+| 271 | Silnik alfa oparty na analizie ofert pracy | w kolejce |
+| 272 | Protokół społecznościowych zwrotów w tokenach | w kolejce |
+| 273 | Platforma eksportu dla producentów zintegrowana z ERP | w kolejce |
+| 274 | Cyfrowy salon fryzjerski w sąsiedztwie | w kolejce |
+| 275 | Samorozwijający się wirtualny idol z RAG | w kolejce |
+| 276 | Cyfrowa tablica wyników wspinaczki z rozpoznawaniem pozy | w kolejce |
+| 277 | Platforma okularów AR z SLAM i kontekstowym RAG | w kolejce |
+| 278 | Orkiestracja różnorodnych robotów (ROS) | w kolejce |
+| 279 | Zarządzanie łańcuchem chłodniczym gotowych dań z IoT | w kolejce |
+| 280 | Obrona reputacji przed atakami w sieci | w kolejce |
+| 281 | Platforma współpracy naukowej w AI ze śledzeniem eksperymentów | w kolejce |
+| 282 | Arbitraż wiadomości giełdowych przez odkrywanie przyczynowości | w kolejce |
+| 283 | Wyszukiwanie okazji inwestycyjnych przez wnioskowanie na grafach | w kolejce |
+| 284 | Doradztwo dla marek z cyfrowym bliźniakiem sklepu | w kolejce |
+| 285 | W pełni automatyczna platforma reklamowa „marketing jako kod” | w kolejce |
+| 286 | Silnik ruchu dla twórców długich filmów z semantycznym cięciem | w kolejce |
+| 287 | Sieć współpracy dostawców dla franczyzy herbaciarni | w kolejce |
+| 288 | Prognoza przychodów i wybór lokalizacji fast foodu z danych przestrzennych | w kolejce |
+| 289 | Wyszukiwarka ukrytych rabatów | w kolejce |
+| 290 | Wspólne tworzenie muzyki i motywacja przez prawa autorskie | w kolejce |
+| 291 | Udziały w prawach do muzyki i płynność przez DeFi | w kolejce |
+| 292 | Generatywny planer wyjazdów integracyjnych | w kolejce |
+| 293 | Depozyt płatności za organizację wesel na smart kontraktach | w kolejce |
+| 294 | Profesjonalne zdjęcia do dokumentów z AI | w kolejce |
+| 295 | Platforma arbitrażu treści i konwersji z agentami LLM | w kolejce |
+| 296 | Dynamiczne ceny i ruch w atrakcjach turystycznych | w kolejce |
+| 297 | Weryfikowalny katalog wiarygodności firm B2B | w kolejce |
+| 298 | Wyszukiwarka kandydatów dla headhunterów (LLM i grafy) | w kolejce |
+| 299 | Obsługa klienta z wieloma agentami i RAG | w kolejce |
+| 300 | Cyfrowy bliźniak łańcucha chłodniczego dla przemysłu | w kolejce |
+| 301 | Inkubator z automatyczną analizą due diligence startupów AI | w kolejce |
+| 302 | Standaryzacja sieci kawiarni specialty | w kolejce |
+| 303 | Platforma prognoz dla franczyzy napojów | w kolejce |
+| 304 | Wieloagentowa platforma analiz inwestycyjnych | w kolejce |
+| 305 | Platforma kredytowa z danymi alternatywnymi | w kolejce |
+| 306 | Wykrywanie nietypowych zachowań seniorów w domu z AI na brzegu sieci | w kolejce |
+| 307 | Rozpoznawanie emocji i korekta zachowań zwierząt | w kolejce |
+| 308 | Automatyczny audyt zgodności przed wejściem na giełdę | w kolejce |
+| 309 | Platforma wzmocnienia widzenia dla okularów AI | w kolejce |
+| 310 | Platforma dostarczania VR z chmurami punktów 6DOF | w kolejce |
+| 311 | Protokół rozwoju i zarządzania marką fanów (DAO) | w kolejce |
+| 312 | Zarządzanie ryzykiem wyceny spółek z analizą nastrojów | w kolejce |
+| 313 | Zabawki kolekcjonerskie łączące świat fizyczny i cyfrowy (NFC) | w kolejce |
+| 314 | Bezpieczna społeczność LGBTQ+ z ochroną tożsamości | w kolejce |
+| 315 | Społeczność „dziennika zdrowia” zwierząt z rozpoznawaniem pozy | w kolejce |
+| 316 | Lokalny hub usług z potwierdzaniem bliskości | w kolejce |
+| 317 | Tożsamość gracza i zarządzanie gildią między łańcuchami | w kolejce |
+| 318 | Wieloagentowy optymalizator planów podróży | w kolejce |
+| 319 | Społeczność strategii inwestycyjnych z wyjaśnialnym AI | w kolejce |
+| 320 | Wirtualna przymierzalnia i inteligentna szafa z AI | w kolejce |
+| 321 | Protokół wynagradzania artystów przez fanów z odciskiem audio | w kolejce |
+| 322 | Przewidywanie viralowych krótkich wideo | w kolejce |
+| 323 | Społeczność kierowców z cyfrowym bliźniakiem stanu auta (OBD-II) | w kolejce |
+| 324 | Dopasowywanie w aplikacji randkowej na grafie preferencji | w kolejce |
+| 325 | Dynamiczna organizacja wspólnych kolacji w mieście | w kolejce |
+| 326 | Mapa cery dla branży kosmetycznej z segmentacją AI | w kolejce |
+| 327 | Protokół zaufania i rozliczeń w pracy dorywczej | w kolejce |
+| 328 | Ekosystem kampusu z uczeniem federacyjnym i ochroną prywatności | w kolejce |
+| 329 | Cyfrowy bliźniak mieszkania do projektowania i zakupów grupowych (3DGS) | w kolejce |
+| 330 | Interaktywna piaskownica do popularyzacji nauki | w kolejce |
+| 331 | Dane o chorobach rzadkich i badania naukowe z ochroną prywatności | w kolejce |
+| 332 | Społecznościowy e-commerce typu headless na grafach | w kolejce |
+| 333 | Rynek przeglądów kodu i „umiejętności jako aktywa” z audytem AI | w kolejce |
+| 334 | Handel przedmiotami między grami | w kolejce |
+| 335 | Platforma rzeczy używanych z oceną stanu przez AI i dynamiczną ceną | w kolejce |
+| 336 | CTF jako usługa i platforma bug bounty | w kolejce |
+| 337 | Platforma cyfrowego due diligence startupów AI | w kolejce |
+| 338 | Rozliczenia w międzynarodowym łańcuchu dostaw z dowodami ZK | w kolejce |
+| 339 | Platforma oznaczania danych RLHF i dystrybucji modeli | w kolejce |
+| 340 | Zarządzanie marką gwiazdy i biblioteką praw autorskich (DAO) | w kolejce |
+| 341 | Platforma krótkich seriali z generowanym wideo i interaktywną fabułą | w kolejce |
+| 342 | SDK do interaktywnych transmisji na żywo (WebRTC) | w kolejce |
+| 343 | DAO kierowców przewozów na aplikację | w kolejce |
+| 344 | Platforma dostaw natychmiastowych z optymalizacją przestrzenną | w kolejce |
+| 345 | Platforma wiedzy z „dowodem uważnej lektury” | w kolejce |
+| 346 | Cyfrowy bliźniak nieruchomości ze skanowaniem 3D | w kolejce |
+| 347 | Platforma dla często latających: optymalizacja punktów i usługi concierge | w kolejce |
+| 348 | Inkubator komiksów ze spójnymi postaciami AI i prawami w Web3 | w kolejce |
+| 349 | Protokół „mózgu kampusu” z uczeniem federacyjnym | w kolejce |
+| 350 | Trener personalny online z rozpoznawaniem ruchu | w kolejce |
+| 351 | Sponsoring sztuki generatywnej (DAO i NFT) | w kolejce |
+| 352 | Platforma wywiadu inwestycyjnego z danymi alternatywnymi | w kolejce |
+| 353 | Głosowy towarzysz AI i opieka zdrowotna dla seniorów | w kolejce |
+| 354 | Dystrybucja biletów NFT z tantiemami z rynku wtórnego | w kolejce |
+| 355 | Platforma krótkich seriali z AI do scenariuszy i castingu | w kolejce |
+| 356 | Chmura dystrybucji mini-gier (WASM, play-to-earn) | w kolejce |
+| 357 | Dystrybucja muzyki z rozpoznawaniem głosu i prawami w Web3 | w kolejce |
+| 358 | Fabryka gadżetów anime z projektami AI i druku na żądanie | w kolejce |
+| 359 | Agent edukacyjny z mapą wiedzy i sokratejskim tutorem AI | w kolejce |
+| 360 | Platforma AI dla handlu z robotami kontrolującymi półki | w kolejce |
+| 361 | System operacyjny doświadczeń hotelowych z IoT i dynamicznymi cenami | w kolejce |
+| 362 | Platforma wideo B2B z automatycznymi streszczeniami i klipami | w kolejce |
+| 363 | Platforma reklamowa z dynamiczną optymalizacją kreacji | w kolejce |
+| 364 | Inkubator marek: komiks w wideo i zarządzanie przez fanów | w kolejce |
+| 365 | „System operacyjny” wirtualnego idola z przechwytywaniem ruchu | w kolejce |
+| 366 | Platforma generatywnych zasobów 3D | w kolejce |
+| 367 | Cyfrowy program lojalnościowy z tokenami niezbywalnymi (SBT) | w kolejce |
+| 368 | Marketing AR z poszukiwaniem skarbów w terenie | w kolejce |
+| 369 | Wprowadzanie gier anime na rynki zagraniczne z audytem losowań | w kolejce |
+| 370 | Kontekstowe lokowanie reklam w treściach wideo | w kolejce |
+| 371 | SaaS dla społeczności fanów anime, komiksów i gier | w kolejce |
+| 372 | Lokalizacja AI i automatyczne napisy dla marek wychodzących za granicę | w kolejce |
+| 373 | Tworzenie doświadczeń przestrzennych w erze Vision Pro | w kolejce |
+| 374 | Narzędzie do automatyzacji podcastów: zarabianie na „ekonomii ucha” | w kolejce |
+| 375 | SaaS do zarządzania parkiem biurowym i coworkingiem | w kolejce |
+| 376 | Kojarzenie par dla osób w średnim i starszym wieku | w kolejce |
+| 377 | Narzędzie do zarządzania niszową społecznością | w kolejce |
+| 378 | SaaS dla grupowych zakupów świeżej żywności w sąsiedztwie | w kolejce |
+| 379 | Narzędzie do organizacji wesel | w kolejce |
+| 380 | Branżowy SaaS dla salonów dla zwierząt i salonów paznokci | w kolejce |
+| 381 | Lokalne pozyskiwanie klientów dla sklepów stacjonarnych | w kolejce |
+| 382 | Tanie wdrożenia IoT w małych firmach | w kolejce |
+| 383 | Wspólne prowadzenie gier niezależnych i mini-gier jako aktywów | w kolejce |
+| 384 | Asystent dystrybucji krótkich seriali | w kolejce |
+| 385 | Generator wideo z fragmentów powieści | w kolejce |
+| 386 | Mini-aplikacja z poradnikami i rankingami do gier | w kolejce |
+| 387 | Lokalizacja krótkich seriali przez AI na rynki zagraniczne | w kolejce |
+| 388 | Przemysłowe tłumaczenie powieści internetowych przez AI | w kolejce |
+| 389 | Narzędzie do lokalizacji gier na wiele języków | w kolejce |
+| 390 | Aplikacja do szukania towarzystwa na kampusie | w kolejce |
+| 391 | System do zarządzania lokalnymi grupami zainteresowań | w kolejce |
+| 392 | Mapa coworkingów dla cyfrowych nomadów | w kolejce |
+| 393 | Dziennik emocji z AI | w kolejce |
+| 394 | Trener kariery AI i symulator rozmów kwalifikacyjnych | w kolejce |
+| 395 | Zestaw narzędzi automatyzacji dla solo-przedsiębiorców | w kolejce |
+| 396 | Panel dla właścicieli aut elektrycznych | w kolejce |
+| 397 | SaaS IoT do zarządzania automatami samoobsługowymi | w kolejce |
+| 398 | Proste testowanie strategii inwestycyjnych i alerty | w kolejce |
+| 399 | Skrypt monitorujący hity sprzedażowe w TikTok Shop | w kolejce |
+| 400 | Narzędzie do rozliczeń pracy dorywczej pracowników fizycznych | w kolejce |
+| 401 | Produkcja dźwięków AI wspierających skupienie | w kolejce |
+| 402 | System ochrony praw autorskich twórców w całej sieci | w kolejce |
+| 403 | Asystent AI do publikowania wideo na wielu platformach | w kolejce |
+| 404 | Radar danych o kampaniach z influencerami | w kolejce |
+| 405 | Skrypty do automatycznej gry i zbierania zasobów w wybranych grach | w kolejce |
+| 406 | Panel aktywów Web3 i narzędzie do rozliczeń | w kolejce |
+| 407 | Wywiadownia talentów w branżach | w kolejce |
+| 408 | SaaS do automatyzacji finansów freelancerów | w kolejce |
+| 409 | Robot AI do przeglądu umów | w kolejce |
+| 410 | Proste alerty z rynku akcji | w kolejce |
+| 411 | Automatyczne dopasowywanie dotacji i ulg dla firm technologicznych | w kolejce |
+| 412 | Analiza biznesplanów i skaner konkurencji | w kolejce |
+| 413 | Prosty system zarządzania udziałami (cap table) | w kolejce |
+| 414 | Zabezpieczenie przed kradzieżą i śledzenie skuterów elektrycznych | w kolejce |
+| 415 | Bot do wyłapywania okazji na platformach z rzeczami używanymi | w kolejce |
+| 416 | Monitoring cen kolekcjonerskich zabawek i wycena na rynku wtórnym | w kolejce |
+| 417 | Plan opieki i panel zdrowia zwierzęcia | w kolejce |
+| 418 | Wtyczka do skanowania smart kontraktów Web3 | w kolejce |
+| 419 | SaaS do zarządzania czytelniami i salami nauki | w kolejce |
+| 420 | Organizacja ostatniego etapu dostaw jedzenia na kampusie | w kolejce |
+| 421 | Filtry anime AI i API do przeróbek treści | w kolejce |
+| 422 | System kolejek i dobierania graczy do gier planszowych i escape roomów | w kolejce |
+| 423 | Radar różnic cenowych elektroniki | w kolejce |
+| 424 | Platforma cyfrowa dla klubów gier fabularnych | w kolejce |
+| 425 | Interaktywna ściana i zamawianie w barze | w kolejce |
+| 426 | Diagnoza dokumentów aplikacyjnych AI i zarządzanie rekrutacją na studia zagraniczne | w kolejce |
+| 427 | Subskrypcja kawy z profilem smaku | w kolejce |
+| 428 | Linia produkcyjna komiksów wideo z AI | w kolejce |
+| 429 | „Sprzedawca wody” w łańcuchu robotyki: dane symulacyjne, oznaczanie i komponenty | w kolejce |
+| 430 | Cyfrowy ośrodek opieki poporodowej | w kolejce |
+| 431 | Ekonomia zwierząt: inteligentne karmniki, obroże na zamówienie i klub członkowski | w kolejce |
+| 432 | Tokenizacja aktywów (RWA) i cyfrowy dolar: „opłata za przejście” w finansach Web3 | w kolejce |
+| 433 | „Arbitraż czasoprzestrzenny” rzeczy używanych: eksport do Afryki | w kolejce |
+| 434 | „Stacja przesiadkowa” ery dużych modeli: agregacja API i rozliczenia dla firm | w kolejce |
+| 435 | „Wykończeniowiec” dużych modeli: wdrożenia prywatne i agenci na zamówienie | w kolejce |
+| 436 | „Dostawca paliwa” ery AI: sprzedaż danych treningowych | w kolejce |
+| 437 | „Dźwignia ludzka” oznaczania danych: platforma crowdsourcingu | w kolejce |
+| 438 | „Siewca” dużych modeli: kanały w social media i ruch do aplikacji AI | w kolejce |
+| 439 | IDE nowej generacji z AI i globalne subskrypcje | w kolejce |
+| 440 | „Złote oko” na brzegu sieci: urządzenia z YOLO i ostrzeganie w zakładach | w kolejce |
+| 441 | „Handlarz mocą obliczeniową”: własne klastry GPU i wynajem | w kolejce |
+| 442 | „Kontroler jakości” dużych modeli: testy GPU, modyfikacje pamięci i stabilność | w kolejce |
+| 443 | [„Redaktor” fabryki treści: narzędzie AI do tekstów i grafik w subskrypcji](ch0443.md) | przetłumaczony |
+| 444 | [„Elektryk na wezwanie” ery AI: instalacja OpenClaw i Claude Code dla klientów](ch0444.md) | przetłumaczony |
+| 445 | [Cyfrowy spedytor: serwis spedycji międzynarodowej](ch0445.md) | przetłumaczony |
+| 446 | [Ekspert od kampanii z AI: agenci w zagranicznych API reklamowych](ch0446.md) | przetłumaczony |
+| 447 | Stacja przesiadkowa dużych modeli: agregacja i dystrybucja API AI | w kolejce |
+| 448 | Agent programistyczny w terminalu: lokalne narzędzie CLI do programowania z AI | w kolejce |
