@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 14 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 17 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -14,9 +14,9 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 8 | [Zarabianie na doradztwie zawodowym i poprawianiu CV](ch0008.md) | przetłumaczony |
 | 9 | [Zarabianie na sieci wirtualnych postaci AI i tanim ruchu](ch0009.md) | przetłumaczony |
 | 10 | [Zarabianie na płatnej społeczności niszowej](ch0010.md) | przetłumaczony |
-| 11 | Zarabianie na sprzedaży wartościowej wiedzy | w kolejce |
-| 14 | Zarabianie na systemie usług eksperckich o wysokiej cenie | w kolejce |
-| 15 | Zarabianie na płatnych aplikacjach w sklepach z aplikacjami | w kolejce |
+| 11 | [Zarabianie na sprzedaży wartościowej wiedzy](ch0011.md) | przetłumaczony |
+| 14 | [Zarabianie na systemie usług eksperckich o wysokiej cenie](ch0014.md) | przetłumaczony |
+| 15 | [Zarabianie na płatnych aplikacjach w sklepach z aplikacjami](ch0015.md) | przetłumaczony |
 | 16 | Zarabianie na sprzedaży kodu jako aktywa | w kolejce |
 | 17 | Zarabianie na oprogramowaniu w subskrypcji | w kolejce |
 | 18 | Zarabianie na pośredniku (proxy) do API dużych modeli językowych | w kolejce |
