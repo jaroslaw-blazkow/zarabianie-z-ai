@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 130 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 227 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -125,83 +125,83 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 122 | [Odsprzedaż usług chmurowych: od startu do wysokiej retencji](ch0122.md) | przetłumaczony |
 | 123 | [Kursy przygotowujące do egzaminów: od zera do zarabiania na wiedzy](ch0123.md) | przetłumaczony |
 | 124 | [Biuro rachunkowe: tani start, pozyskiwanie klientów i wysoka retencja](ch0124.md) | przetłumaczony |
-| 125 | Stacjonarny klub gier planszowych: przewaga dzięki technologii | w kolejce |
-| 126 | Agencja reklamowa bez dużych nakładów: „kopalnia złota” programisty | w kolejce |
-| 127 | Pierwszy krok do życia cyfrowego nomady: drogie, indywidualne plany podróży | w kolejce |
-| 128 | Biznes edukacyjny programisty: pośrednictwo korepetytorów z IT i matematyki | w kolejce |
-| 129 | Sesje zdjęciowe wizerunkowe dla konkretnych zawodów | w kolejce |
-| 130 | Prezenty dla geeków i kreatywne opakowania na zamówienie | w kolejce |
-| 131 | Opieka nad zwierzętami w domu klienta z monitoringiem | w kolejce |
-| 132 | Rośliny do biur w subskrypcji i dostawy kwiatów | w kolejce |
-| 133 | Koszulki i gadżety z grafiką dla wąskich grup odbiorców | w kolejce |
-| 134 | Ozdoby z elektroodpadów w stylu cyberpunk na zamówienie | w kolejce |
-| 136 | Płatna subskrypcja zaawansowanych kursów technicznych | w kolejce |
-| 137 | Angielski techniczny dla programistów: zajęcia indywidualne | w kolejce |
-| 138 | Intensywny kurs programowania dla zupełnie początkujących | w kolejce |
-| 139 | Marka osobista: głęboki blog techniczny i płatne kolumny | w kolejce |
-| 140 (f) | Podcast techniczny i wywiady branżowe jako aktywo | w kolejce |
-| 141 | Niszowa społeczność techniczna i płatne grupy | w kolejce |
-| 142 | Licencjonowanie komponentów kodu i szablonów do użytku komercyjnego | w kolejce |
-| 143 | Domeny o wysokiej wartości i arbitraż aktywów wirtualnych | w kolejce |
+| 125 | [Stacjonarny klub gier planszowych: przewaga dzięki technologii](ch0125.md) | przetłumaczony |
+| 126 | [Agencja reklamowa bez dużych nakładów: „kopalnia złota” programisty](ch0126.md) | przetłumaczony |
+| 127 | [Pierwszy krok do życia cyfrowego nomady: drogie, indywidualne plany podróży](ch0127.md) | przetłumaczony |
+| 128 | [Biznes edukacyjny programisty: pośrednictwo korepetytorów z IT i matematyki](ch0128.md) | przetłumaczony |
+| 129 | [Sesje zdjęciowe wizerunkowe dla konkretnych zawodów](ch0129.md) | przetłumaczony |
+| 130 | [Prezenty dla geeków i kreatywne opakowania na zamówienie](ch0130.md) | przetłumaczony |
+| 131 | [Opieka nad zwierzętami w domu klienta z monitoringiem](ch0131.md) | przetłumaczony |
+| 132 | [Rośliny do biur w subskrypcji i dostawy kwiatów](ch0132.md) | przetłumaczony |
+| 133 | [Koszulki i gadżety z grafiką dla wąskich grup odbiorców](ch0133.md) | przetłumaczony |
+| 134 | [Ozdoby z elektroodpadów w stylu cyberpunk na zamówienie](ch0134.md) | przetłumaczony |
+| 136 | [Płatna subskrypcja zaawansowanych kursów technicznych](ch0136.md) | przetłumaczony |
+| 137 | [Angielski techniczny dla programistów: zajęcia indywidualne](ch0137.md) | przetłumaczony |
+| 138 | [Intensywny kurs programowania dla zupełnie początkujących](ch0138.md) | przetłumaczony |
+| 139 | [Marka osobista: głęboki blog techniczny i płatne kolumny](ch0139.md) | przetłumaczony |
+| 140 (f) | [Podcast techniczny i wywiady branżowe jako aktywo](ch0140-f.md) | przetłumaczony |
+| 141 | [Niszowa społeczność techniczna i płatne grupy](ch0141.md) | przetłumaczony |
+| 142 | [Licencjonowanie komponentów kodu i szablonów do użytku komercyjnego](ch0142.md) | przetłumaczony |
+| 143 | [Domeny o wysokiej wartości i arbitraż aktywów wirtualnych](ch0143.md) | przetłumaczony |
 | 144 | [Marketing afiliacyjny w IT i polecanie SaaS](ch0144.md) | przetłumaczony |
 | 145 | [Wirtualny asystent oparty na AI jako usługa](ch0145.md) | przetłumaczony |
 | 146 | [Analiza danych biznesowych dla małych i średnich firm](ch0146.md) | przetłumaczony |
 | 147 | [Etyczny hacking (bug bounty) i zabezpieczanie małych firm](ch0147.md) | przetłumaczony |
-| 148 | Projekty i montaż inteligentnego domu | w kolejce |
-| 149 | Spersonalizowane plany zdrowotne na podstawie danych z urządzeń | w kolejce |
-| 150 | Organizacja płatnych spotkań i webinarów technicznych | w kolejce |
-| 151 | Odsprzedaż rzadkich książek technicznych i notatek cyfrowych | w kolejce |
-| 152 | Wynajem inteligentnych zabawek edukacyjnych i zajęcia z technologii | w kolejce |
-| 153 | Druk 3D na zamówienie i akcesoria na biurko dla geeków | w kolejce |
-| 154 | Monitoring formaldehydu i optymalizacja środowiska w domu | w kolejce |
-| 155 | Zakupy na zlecenie i „łapanie” trudno dostępnych zasobów w niszach | w kolejce |
-| 156 | Korekta zachowań zwierząt i instalacja inteligentnych karmników | w kolejce |
-| 157 | Pozyskiwanie klientów dla pralni luksusowych butów i torebek | w kolejce |
-| 158 | Organizacja wydarzeń i cyfrowa obsługa procesów | w kolejce |
-| 159 | Doradztwo modowe na podstawie danych o sylwetce i przymierzalnia 3D | w kolejce |
-| 160 | System nauki z AI i indywidualne ścieżki poprawy wyników | w kolejce |
-| 161 | Inteligentny dom i zdalna opieka dla osób starszych | w kolejce |
-| 162 | Dostawy z kontrolą temperatury dla drogiej żywności i leków | w kolejce |
-| 163 | Konfiguracja i serwis robotów sprzątających w domach geeków | w kolejce |
-| 164 | Ubezpieczone dostawy lokalne elektroniki i cennych przedmiotów | w kolejce |
+| 148 | [Projekty i montaż inteligentnego domu](ch0148.md) | przetłumaczony |
+| 149 | [Spersonalizowane plany zdrowotne na podstawie danych z urządzeń](ch0149.md) | przetłumaczony |
+| 150 | [Organizacja płatnych spotkań i webinarów technicznych](ch0150.md) | przetłumaczony |
+| 151 | [Odsprzedaż rzadkich książek technicznych i notatek cyfrowych](ch0151.md) | przetłumaczony |
+| 152 | [Wynajem inteligentnych zabawek edukacyjnych i zajęcia z technologii](ch0152.md) | przetłumaczony |
+| 153 | [Druk 3D na zamówienie i akcesoria na biurko dla geeków](ch0153.md) | przetłumaczony |
+| 154 | [Monitoring formaldehydu i optymalizacja środowiska w domu](ch0154.md) | przetłumaczony |
+| 155 | [Zakupy na zlecenie i „łapanie” trudno dostępnych zasobów w niszach](ch0155.md) | przetłumaczony |
+| 156 | [Korekta zachowań zwierząt i instalacja inteligentnych karmników](ch0156.md) | przetłumaczony |
+| 157 | [Pozyskiwanie klientów dla pralni luksusowych butów i torebek](ch0157.md) | przetłumaczony |
+| 158 | [Organizacja wydarzeń i cyfrowa obsługa procesów](ch0158.md) | przetłumaczony |
+| 159 | [Doradztwo modowe na podstawie danych o sylwetce i przymierzalnia 3D](ch0159.md) | przetłumaczony |
+| 160 | [System nauki z AI i indywidualne ścieżki poprawy wyników](ch0160.md) | przetłumaczony |
+| 161 | [Inteligentny dom i zdalna opieka dla osób starszych](ch0161.md) | przetłumaczony |
+| 162 | [Dostawy z kontrolą temperatury dla drogiej żywności i leków](ch0162.md) | przetłumaczony |
+| 163 | [Konfiguracja i serwis robotów sprzątających w domach geeków](ch0163.md) | przetłumaczony |
+| 164 | [Ubezpieczone dostawy lokalne elektroniki i cennych przedmiotów](ch0164.md) | przetłumaczony |
 | 165 | Automatyczne jadłospisy dla osób na redukcji i wybranych grup | w kolejce |
 | 166 | Subskrypcja wysokiej jakości herbaty do biur | w kolejce |
 | 167 | [Zestawy posiłków o niskim indeksie glikemicznym dla zapracowanych](ch0167.md) | przetłumaczony |
-| 168 | Dobór napojów w puszkach do środowisk pracy umysłowej | w kolejce |
-| 169 | Subskrypcyjny podcast dla geeków | w kolejce |
-| 170 | Praktyczny kurs angielskiego technicznego dla programistów | w kolejce |
-| 171 | Powieści dla odbiorców technicznych i budowa marki literackiej | w kolejce |
-| 172 | Składanie stacji roboczych do AI, uczenia maszynowego i projektowania | w kolejce |
-| 173 | Naprawa cennej elektroniki i informatyka śledcza | w kolejce |
-| 174 | Klub gier planszowych dla geeków z automatyzacją i wysoką retencją | w kolejce |
-| 175 | Gry fabularne typu „murder mystery” z mieszaną rzeczywistością | w kolejce |
-| 176 | Cyfryzacja szkół tańca i zajęć artystycznych dla dzieci | w kolejce |
-| 177 | Płatna społeczność techniczna dla zamożnych odbiorców | w kolejce |
-| 178 | Prowadzenie sklepów internetowych na zlecenie w oparciu o dane | w kolejce |
-| 179 | Społeczność o agentach AI i dużych modelach w biznesie | w kolejce |
-| 180 | Organizacja branżowych szczytów technologicznych i rad prezesów | w kolejce |
-| 181 | Silnik reklamy programmatic z kreacjami AI | w kolejce |
-| 182 | Automatyzacja wiz dla cyfrowych nomadów i zgodność z przepisami | w kolejce |
-| 183 | Usługi wizowe dla talentów AI i specjalistów technicznych | w kolejce |
-| 184 | Usługi rekrutacji na studia zagraniczne z automatyzacją dokumentów AI | w kolejce |
+| 168 | [Dobór napojów w puszkach do środowisk pracy umysłowej](ch0168.md) | przetłumaczony |
+| 169 | [Subskrypcyjny podcast dla geeków](ch0169.md) | przetłumaczony |
+| 170 | [Praktyczny kurs angielskiego technicznego dla programistów](ch0170.md) | przetłumaczony |
+| 171 | [Powieści dla odbiorców technicznych i budowa marki literackiej](ch0171.md) | przetłumaczony |
+| 172 | [Składanie stacji roboczych do AI, uczenia maszynowego i projektowania](ch0172.md) | przetłumaczony |
+| 173 | [Naprawa cennej elektroniki i informatyka śledcza](ch0173.md) | przetłumaczony |
+| 174 | [Klub gier planszowych dla geeków z automatyzacją i wysoką retencją](ch0174.md) | przetłumaczony |
+| 175 | [Gry fabularne typu „murder mystery” z mieszaną rzeczywistością](ch0175.md) | przetłumaczony |
+| 176 | [Cyfryzacja szkół tańca i zajęć artystycznych dla dzieci](ch0176.md) | przetłumaczony |
+| 177 | [Płatna społeczność techniczna dla zamożnych odbiorców](ch0177.md) | przetłumaczony |
+| 178 | [Prowadzenie sklepów internetowych na zlecenie w oparciu o dane](ch0178.md) | przetłumaczony |
+| 179 | [Społeczność o agentach AI i dużych modelach w biznesie](ch0179.md) | przetłumaczony |
+| 180 | [Organizacja branżowych szczytów technologicznych i rad prezesów](ch0180.md) | przetłumaczony |
+| 181 | [Silnik reklamy programmatic z kreacjami AI](ch0181.md) | przetłumaczony |
+| 182 | [Automatyzacja wiz dla cyfrowych nomadów i zgodność z przepisami](ch0182.md) | przetłumaczony |
+| 183 | [Usługi wizowe dla talentów AI i specjalistów technicznych](ch0183.md) | przetłumaczony |
+| 184 | [Usługi rekrutacji na studia zagraniczne z automatyzacją dokumentów AI](ch0184.md) | przetłumaczony |
 | 185 | Doradztwo cyfrowe i CTO na część etatu (Fractional CTO) dla MŚP | w kolejce |
 | 186 | Automatyzacja LaTeX i dopracowanie artykułów naukowych | w kolejce |
 | 187 | Platforma wykrywania treści AI i śledzenia znaków wodnych | w kolejce |
 | 188 | Arbitraż prywatnej mocy obliczeniowej GPU (DePIN i serverless) | w kolejce |
-| 189 | Zarządzanie domenami z prognozą nowych trendów przez AI | w kolejce |
-| 190 | Hub integracji API i kojarzenia firm B2B w branżach | w kolejce |
-| 191 | Bot do automatycznego porównywania cen i arbitrażu | w kolejce |
-| 192 | SaaS do zakupów grupowych w sąsiedztwie | w kolejce |
-| 193 | Eksport towarów przez TikTok z tłumaczeniem AI | w kolejce |
-| 194 | Platforma importu drogich i rzadkich towarów | w kolejce |
-| 195 | Import suplementów i sprzętu medycznego z analizą składu | w kolejce |
-| 196 | System przyciągania klientów do sklepów stacjonarnych (O2O) z danymi lokalizacyjnymi | w kolejce |
-| 197 | Badania branżowe z monitoringiem opinii (NLP) i raportami AI | w kolejce |
-| 198 | Współinwestowanie w startupy na podstawie audytu kodu | w kolejce |
-| 199 | Lekki SaaS typu lakehouse i automatyczne ETL dla MŚP | w kolejce |
-| 200 | SaaS do realistycznych zdjęć produktów (3D Gaussian Splatting i AI) | w kolejce |
-| 201 | Platforma crowdsourcingu oznaczeń eksperckich do RLHF | w kolejce |
-| 202 | Zarządzana baza wektorowa dla RAG | w kolejce |
+| 189 | [Zarządzanie domenami z prognozą nowych trendów przez AI](ch0189.md) | przetłumaczony |
+| 190 | [Hub integracji API i kojarzenia firm B2B w branżach](ch0190.md) | przetłumaczony |
+| 191 | [Bot do automatycznego porównywania cen i arbitrażu](ch0191.md) | przetłumaczony |
+| 192 | [SaaS do zakupów grupowych w sąsiedztwie](ch0192.md) | przetłumaczony |
+| 193 | [Eksport towarów przez TikTok z tłumaczeniem AI](ch0193.md) | przetłumaczony |
+| 194 | [Platforma importu drogich i rzadkich towarów](ch0194.md) | przetłumaczony |
+| 195 | [Import suplementów i sprzętu medycznego z analizą składu](ch0195.md) | przetłumaczony |
+| 196 | [System przyciągania klientów do sklepów stacjonarnych (O2O) z danymi lokalizacyjnymi](ch0196.md) | przetłumaczony |
+| 197 | [Badania branżowe z monitoringiem opinii (NLP) i raportami AI](ch0197.md) | przetłumaczony |
+| 198 | [Współinwestowanie w startupy na podstawie audytu kodu](ch0198.md) | przetłumaczony |
+| 199 | [Lekki SaaS typu lakehouse i automatyczne ETL dla MŚP](ch0199.md) | przetłumaczony |
+| 200 | [SaaS do realistycznych zdjęć produktów (3D Gaussian Splatting i AI)](ch0200.md) | przetłumaczony |
+| 201 | [Platforma crowdsourcingu oznaczeń eksperckich do RLHF](ch0201.md) | przetłumaczony |
+| 202 | [Zarządzana baza wektorowa dla RAG](ch0202.md) | przetłumaczony |
 | 203 | Platforma współpracy dla doświadczonych specjalistów i CTO na część etatu | w kolejce |
 | 204 | Audyt strategii cyfrowej dla MŚP z agentami AI | w kolejce |
 | 205 | Silnik licytacji reklam w czasie rzeczywistym (RTB) z uczeniem ze wzmocnieniem | w kolejce |
@@ -209,43 +209,43 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 207 | Biżuteria generatywna i dzieła sztuki z AI i druku 3D | w kolejce |
 | 208 | Przejrzysta platforma logistyki międzynarodowej z agregacją API | w kolejce |
 | 209 | Zarządzanie logistyką z wieloma agentami i optymalizacją tras | w kolejce |
-| 210 | Odzyskiwanie danych w czystym laboratorium i naprawa na poziomie układów | w kolejce |
-| 211 | Zarządzanie majątkiem oparte na danych i strategiach ilościowych | w kolejce |
-| 212 | Prowadzenie marek D2C w architekturze headless commerce | w kolejce |
-| 213 | Osobisty asystent zakupowy AI z danymi z wielu platform | w kolejce |
-| 214 | Automatyczna produkcja krótkich wideo z wieloma agentami AI | w kolejce |
-| 215 | Całodobowa sprzedaż na żywo z cyfrowym człowiekiem | w kolejce |
-| 216 | Audyt smart kontraktów i LegalTech dla Web3 | w kolejce |
-| 217 | Radar talentów technicznych z dopasowaniem przez LLM | w kolejce |
-| 218 | Zarządzanie majątkiem oparte na danych (wersja 2) | w kolejce |
-| 219 | Parametryczne projektowanie budynków (generative design, BIM) | w kolejce |
-| 220 | Marketing jako kod: automatyzacja wzrostu marki | w kolejce |
-| 221 | Prognozowanie arbitrażu cenowego w handlu międzynarodowym | w kolejce |
-| 222 | Automatyzacja zakupów mediowych i weryfikacja konwersji influencerów | w kolejce |
+| 210 | [Odzyskiwanie danych w czystym laboratorium i naprawa na poziomie układów](ch0210.md) | przetłumaczony |
+| 211 | [Zarządzanie majątkiem oparte na danych i strategiach ilościowych](ch0211.md) | przetłumaczony |
+| 212 | [Prowadzenie marek D2C w architekturze headless commerce](ch0212.md) | przetłumaczony |
+| 213 | [Osobisty asystent zakupowy AI z danymi z wielu platform](ch0213.md) | przetłumaczony |
+| 214 | [Automatyczna produkcja krótkich wideo z wieloma agentami AI](ch0214.md) | przetłumaczony |
+| 215 | [Całodobowa sprzedaż na żywo z cyfrowym człowiekiem](ch0215.md) | przetłumaczony |
+| 216 | [Audyt smart kontraktów i LegalTech dla Web3](ch0216.md) | przetłumaczony |
+| 217 | [Radar talentów technicznych z dopasowaniem przez LLM](ch0217.md) | przetłumaczony |
+| 218 | [Zarządzanie majątkiem oparte na danych (wersja 2)](ch0218.md) | przetłumaczony |
+| 219 | [Parametryczne projektowanie budynków (generative design, BIM)](ch0219.md) | przetłumaczony |
+| 220 | [Marketing jako kod: automatyzacja wzrostu marki](ch0220.md) | przetłumaczony |
+| 221 | [Prognozowanie arbitrażu cenowego w handlu międzynarodowym](ch0221.md) | przetłumaczony |
+| 222 | [Automatyzacja zakupów mediowych i weryfikacja konwersji influencerów](ch0222.md) | przetłumaczony |
 | 223 | Pozyskiwanie klientów z reklam w wyszukiwarce z pomocą AI | w kolejce |
 | 224 | Protokół P2P do wymiany wartości na smart kontraktach | w kolejce |
 | 225 | Pozyskiwanie klientów jak handel algorytmiczny | w kolejce |
 | 226 | Własna platforma DSP dla reklamy programmatic w branży | w kolejce |
 | 227 | Platforma SSP z dynamicznym ustalaniem cen ruchu | w kolejce |
 | 228 | Zaufana wymiana danych: dowody z wiedzą zerową i uczenie federacyjne | w kolejce |
-| 229 | Platforma CDP i automatyzacja marketingu do własnej bazy klientów | w kolejce |
-| 230 | Silnik wzrostu ASO z monitoringiem algorytmów App Store | w kolejce |
-| 231 | Od licytacji w czasie rzeczywistym do automatycznych kampanii AI | w kolejce |
-| 232 | Od agencji reklamowej do agencji marketingowej opartej na API | w kolejce |
-| 233 | Protokół dostaw z gwarancją na dowodach z wiedzą zerową i smart kontraktach | w kolejce |
-| 234 | Zaawansowana ochrona przed botami oparta na biometrii behawioralnej | w kolejce |
-| 235 | Od skanera statycznego do silnika automatycznych poprawek z LLM | w kolejce |
-| 236 | Platforma e-sportowa z obliczeniami brzegowymi i szyfrowaniem | w kolejce |
-| 237 | Wirtualne studio fotograficzne w chmurze (SAM + SDXL) | w kolejce |
-| 238 | Fabryka wirtualnych idoli AI z RAG i analizą emocji | w kolejce |
-| 239 | Od narzędzi bezpieczeństwa do SaaS „aktywnej obrony” | w kolejce |
-| 240 | Wydajny WAF na eBPF i obliczeniach brzegowych | w kolejce |
-| 241 | Architektura SASE typu zero trust na Wasm | w kolejce |
-| 242 | Zdecentralizowana platforma ruchu dla fanów anime | w kolejce |
-| 243 | Od kolekcji cyfrowych do marek fizyczno-cyfrowych (phygital) | w kolejce |
-| 244 | Układy AI na brzegu sieci (YOLO, kwantyzacja na NPU) | w kolejce |
-| 245 | Strojenie wydajności koparek kryptowalut z AI | w kolejce |
-| 246 | Silnik alfa do handlu ilościowego (rachunek stochastyczny, HFT) | w kolejce |
+| 229 | [Platforma CDP i automatyzacja marketingu do własnej bazy klientów](ch0229.md) | przetłumaczony |
+| 230 | [Silnik wzrostu ASO z monitoringiem algorytmów App Store](ch0230.md) | przetłumaczony |
+| 231 | [Od licytacji w czasie rzeczywistym do automatycznych kampanii AI](ch0231.md) | przetłumaczony |
+| 232 | [Od agencji reklamowej do agencji marketingowej opartej na API](ch0232.md) | przetłumaczony |
+| 233 | [Protokół dostaw z gwarancją na dowodach z wiedzą zerową i smart kontraktach](ch0233.md) | przetłumaczony |
+| 234 | [Zaawansowana ochrona przed botami oparta na biometrii behawioralnej](ch0234.md) | przetłumaczony |
+| 235 | [Od skanera statycznego do silnika automatycznych poprawek z LLM](ch0235.md) | przetłumaczony |
+| 236 | [Platforma e-sportowa z obliczeniami brzegowymi i szyfrowaniem](ch0236.md) | przetłumaczony |
+| 237 | [Wirtualne studio fotograficzne w chmurze (SAM + SDXL)](ch0237.md) | przetłumaczony |
+| 238 | [Fabryka wirtualnych idoli AI z RAG i analizą emocji](ch0238.md) | przetłumaczony |
+| 239 | [Od narzędzi bezpieczeństwa do SaaS „aktywnej obrony”](ch0239.md) | przetłumaczony |
+| 240 | [Wydajny WAF na eBPF i obliczeniach brzegowych](ch0240.md) | przetłumaczony |
+| 241 | [Architektura SASE typu zero trust na Wasm](ch0241.md) | przetłumaczony |
+| 242 | [Zdecentralizowana platforma ruchu dla fanów anime](ch0242.md) | przetłumaczony |
+| 243 | [Od kolekcji cyfrowych do marek fizyczno-cyfrowych (phygital)](ch0243.md) | przetłumaczony |
+| 244 | [Układy AI na brzegu sieci (YOLO, kwantyzacja na NPU)](ch0244.md) | przetłumaczony |
+| 245 | [Strojenie wydajności koparek kryptowalut z AI](ch0245.md) | przetłumaczony |
+| 246 | [Silnik alfa do handlu ilościowego (rachunek stochastyczny, HFT)](ch0246.md) | przetłumaczony |
 | 247 | Silnik arbitrażu z eksploracją danych i API łańcuchów dostaw | w kolejce |
 | 248 | Programowa dystrybucja krótkich seriali w modelu CPS | w kolejce |
 | 249 | Od transmisji na żywo do „cyfrowej siły roboczej” AI | w kolejce |
