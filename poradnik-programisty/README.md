@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 242 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 251 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -187,7 +187,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 185 | [Doradztwo cyfrowe i CTO na część etatu (Fractional CTO) dla MŚP](ch0185.md) | przetłumaczony |
 | 186 | [Automatyzacja LaTeX i dopracowanie artykułów naukowych](ch0186.md) | przetłumaczony |
 | 187 | [Platforma wykrywania treści AI i śledzenia znaków wodnych](ch0187.md) | przetłumaczony |
-| 188 | Arbitraż prywatnej mocy obliczeniowej GPU (DePIN i serverless) | w kolejce |
+| 188 | [Arbitraż prywatnej mocy obliczeniowej GPU (DePIN i serverless)](ch0188.md) | przetłumaczony |
 | 189 | [Zarządzanie domenami z prognozą nowych trendów przez AI](ch0189.md) | przetłumaczony |
 | 190 | [Hub integracji API i kojarzenia firm B2B w branżach](ch0190.md) | przetłumaczony |
 | 191 | [Bot do automatycznego porównywania cen i arbitrażu](ch0191.md) | przetłumaczony |
@@ -205,7 +205,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 203 | [Platforma współpracy dla doświadczonych specjalistów i CTO na część etatu](ch0203.md) | przetłumaczony |
 | 204 | [Audyt strategii cyfrowej dla MŚP z agentami AI](ch0204.md) | przetłumaczony |
 | 205 | [Silnik licytacji reklam w czasie rzeczywistym (RTB) z uczeniem ze wzmocnieniem](ch0205.md) | przetłumaczony |
-| 206 | Monitoring nastrojów konsumentów w branży z analizą semantyczną | w kolejce |
+| 206 | [Monitoring nastrojów konsumentów w branży z analizą semantyczną](ch0206.md) | przetłumaczony |
 | 207 | Biżuteria generatywna i dzieła sztuki z AI i druku 3D | w kolejce |
 | 208 | Przejrzysta platforma logistyki międzynarodowej z agregacją API | w kolejce |
 | 209 | Zarządzanie logistyką z wieloma agentami i optymalizacją tras | w kolejce |
@@ -224,8 +224,8 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 222 | [Automatyzacja zakupów mediowych i weryfikacja konwersji influencerów](ch0222.md) | przetłumaczony |
 | 223 | [Pozyskiwanie klientów z reklam w wyszukiwarce z pomocą AI](ch0223.md) | przetłumaczony |
 | 224 | [Protokół P2P do wymiany wartości na smart kontraktach](ch0224.md) | przetłumaczony |
-| 225 | Pozyskiwanie klientów jak handel algorytmiczny | w kolejce |
-| 226 | Własna platforma DSP dla reklamy programmatic w branży | w kolejce |
+| 225 | [Pozyskiwanie klientów jak handel algorytmiczny](ch0225.md) | przetłumaczony |
+| 226 | [Własna platforma DSP dla reklamy programmatic w branży](ch0226.md) | przetłumaczony |
 | 227 | Platforma SSP z dynamicznym ustalaniem cen ruchu | w kolejce |
 | 228 | Zaufana wymiana danych: dowody z wiedzą zerową i uczenie federacyjne | w kolejce |
 | 229 | [Platforma CDP i automatyzacja marketingu do własnej bazy klientów](ch0229.md) | przetłumaczony |
@@ -249,15 +249,15 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 247 | [Silnik arbitrażu z eksploracją danych i API łańcuchów dostaw](ch0247.md) | przetłumaczony |
 | 248 | [Programowa dystrybucja krótkich seriali w modelu CPS](ch0248.md) | przetłumaczony |
 | 249 | [Od transmisji na żywo do „cyfrowej siły roboczej” AI](ch0249.md) | przetłumaczony |
-| 250 | Zdecentralizowana bramka e-commerce oparta na zainteresowaniach | w kolejce |
-| 251 | Analiza ruchu i zachowań w centrach handlowych (YOLOv10) | w kolejce |
+| 250 | [Zdecentralizowana bramka e-commerce oparta na zainteresowaniach](ch0250.md) | przetłumaczony |
+| 251 | [Analiza ruchu i zachowań w centrach handlowych (YOLOv10)](ch0251.md) | przetłumaczony |
 | 252 | Zautomatyzowana fabryka treści dla twórców | w kolejce |
 | 253 | Przewidywanie klikalności reklam (CTR) modelem ViT | w kolejce |
 | 254 | Wywiad o zagrożeniach na grafowej bazie danych | w kolejce |
 | 255 | [Interaktywna powieść bez końca z RAG i agentami](ch0255.md) | przetłumaczony |
 | 256 | [Galeria tapet o wysokiej estetyce (LAION-Aesthetics)](ch0256.md) | przetłumaczony |
-| 257 | Platforma komponentów UI typu „projekt to kod” | w kolejce |
-| 258 | Dynamiczne tapety pulpitu dla geeków (WebGL, shadery) | w kolejce |
+| 257 | [Platforma komponentów UI typu „projekt to kod”](ch0257.md) | przetłumaczony |
+| 258 | [Dynamiczne tapety pulpitu dla geeków (WebGL, shadery)](ch0258.md) | przetłumaczony |
 | 259 | Projektowanie i dystrybucja ikon z wektoryzacją AI | w kolejce |
 | 260 | Silnik SEO oparty na encjach i grafie wiedzy | w kolejce |
 | 261 | Precyzyjne rolnictwo z obrazowaniem hiperspektralnym i AI | w kolejce |
@@ -279,7 +279,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 277 | Platforma okularów AR z SLAM i kontekstowym RAG | w kolejce |
 | 278 | Orkiestracja różnorodnych robotów (ROS) | w kolejce |
 | 279 | Zarządzanie łańcuchem chłodniczym gotowych dań z IoT | w kolejce |
-| 280 | Obrona reputacji przed atakami w sieci | w kolejce |
+| 280 | [Obrona reputacji przed atakami w sieci](ch0280.md) | przetłumaczony |
 | 281 | Platforma współpracy naukowej w AI ze śledzeniem eksperymentów | w kolejce |
 | 282 | Arbitraż wiadomości giełdowych przez odkrywanie przyczynowości | w kolejce |
 | 283 | Wyszukiwanie okazji inwestycyjnych przez wnioskowanie na grafach | w kolejce |
