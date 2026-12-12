@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 112 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 118 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -94,33 +94,33 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 91 | [Platforma łącząca trenerów personalnych z klientami](ch0091.md) | przetłumaczony |
 | 92 | [Jak legalnie zarabiać na platformie drobnych pożyczek](ch0092.md) | przetłumaczony |
 | 93 | [Jak zarabiać na platformie handlu rzeczami używanymi](ch0093.md) | przetłumaczony |
-| 94 | Zarabianie na katalogu stron i odsprzedaży ruchu | w kolejce |
+| 94 | [Zarabianie na katalogu stron i odsprzedaży ruchu](ch0094.md) | przetłumaczony |
 | 95 | [Dodatkowy dochód programisty: ranking wzrostu stron AI](ch0095.md) | przetłumaczony |
 | 96 | [Kojarzenie startupów z inwestorami: logika zarobku i praktyka](ch0096.md) | przetłumaczony |
 | 97 | [Dodatkowy dochód programisty: prowadzenie kampanii w Google i na Facebooku](ch0097.md) | przetłumaczony |
-| 98 | Zarabianie na pozyskiwaniu rejestracji dla reklamodawców | w kolejce |
+| 98 | [Zarabianie na pozyskiwaniu rejestracji dla reklamodawców](ch0098.md) | przetłumaczony |
 | 99 | Jak zarabiać na „boostingu” w grach (granie na zlecenie) | w kolejce |
 | 100 | [Jak programista może zarabiać na inwestowaniu w krótkie seriale](ch0100.md) | przetłumaczony |
 | 101 | [Niezależne mini-gry: od podstaw do zysku](ch0101.md) | przetłumaczony |
 | 102 | [Prowadzenie kampanii reklamowych za granicą: lekki biznes i pozyskiwanie klientów](ch0102.md) | przetłumaczony |
 | 103 | [Jak od zera zbudować markę w stylu anime i na niej zarabiać](ch0103.md) | przetłumaczony |
 | 104 | [Interaktywne opowieści: od pisania do monetyzacji treści](ch0104.md) | przetłumaczony |
-| 105 | Omijając gigantów: niszowe komunikatory | w kolejce |
+| 105 | [Omijając gigantów: niszowe komunikatory](ch0105.md) | przetłumaczony |
 | 106 | Discord: tanie budowanie wartościowej społeczności | w kolejce |
 | 107 | [Dodatkowy dochód za granicą: jak zarabiać na Reddicie na wiedzy eksperckiej](ch0107.md) | przetłumaczony |
 | 108 | [Zarządzanie współczesną świątynią: od miejsca kultury do trwałej działalności](ch0108.md) | przetłumaczony |
 | 109 | [Zarabianie w podróży: kanał podróżniczy na YouTube](ch0109.md) | przetłumaczony |
 | 110 | [Zarabianie głosem: dochodowy podcast od zera](ch0110.md) | przetłumaczony |
 | 111 | [Jak zarabiać na transmisjach na żywo na Xiaohongshu (i podobnych platformach)](ch0111.md) | przetłumaczony |
-| 112 | Agencja transmisji grupowych: od amatorów do profesjonalnego zespołu | w kolejce |
-| 113 | Sojusz twórców: ekosystem o wysokiej monetyzacji od zera | w kolejce |
+| 112 | [Agencja transmisji grupowych: od amatorów do profesjonalnego zespołu](ch0112.md) | przetłumaczony |
+| 113 | [Sojusz twórców: ekosystem o wysokiej monetyzacji od zera](ch0113.md) | przetłumaczony |
 | 114 | Sprzedaż biletów lotniczych i podróży: jak wykorzystać przewagę informacyjną | w kolejce |
 | 115 | [Handel z Bliskim Wschodem: od wyboru produktów do stałych klientów](ch0115.md) | przetłumaczony |
 | 116 | [Ilustrator w stylu anime: od startu do stabilnych przychodów](ch0116.md) | przetłumaczony |
 | 117 | [Zarabianie na naklejkach i emotkach: od startu do własnej społeczności](ch0117.md) | przetłumaczony |
 | 118 | [Biznes „sprzedaży łopat”: dochodowe narzędzie dla twórców treści](ch0118.md) | przetłumaczony |
 | 119 | [Giełda chińska (akcje A): przewaga informacyjna i przewaga oczekiwań](ch0119.md) | przetłumaczony |
-| 120 | AIGC: społeczność do udostępniania obrazów, która zarabia | w kolejce |
+| 120 | [AIGC: społeczność do udostępniania obrazów, która zarabia](ch0120.md) | przetłumaczony |
 | 121 | Dochodowa społeczność z obrazami AI od zera | w kolejce |
 | 122 | Odsprzedaż usług chmurowych: od startu do wysokiej retencji | w kolejce |
 | 123 | Kursy przygotowujące do egzaminów: od zera do zarabiania na wiedzy | w kolejce |
