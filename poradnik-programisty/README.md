@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 128 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 130 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 144 | [Marketing afiliacyjny w IT i polecanie SaaS](ch0144.md) | przetłumaczony |
 | 145 | [Wirtualny asystent oparty na AI jako usługa](ch0145.md) | przetłumaczony |
 | 146 | [Analiza danych biznesowych dla małych i średnich firm](ch0146.md) | przetłumaczony |
-| 147 | Etyczny hacking (bug bounty) i zabezpieczanie małych firm | w kolejce |
+| 147 | [Etyczny hacking (bug bounty) i zabezpieczanie małych firm](ch0147.md) | przetłumaczony |
 | 148 | Projekty i montaż inteligentnego domu | w kolejce |
 | 149 | Spersonalizowane plany zdrowotne na podstawie danych z urządzeń | w kolejce |
 | 150 | Organizacja płatnych spotkań i webinarów technicznych | w kolejce |
@@ -166,7 +166,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 164 | Ubezpieczone dostawy lokalne elektroniki i cennych przedmiotów | w kolejce |
 | 165 | Automatyczne jadłospisy dla osób na redukcji i wybranych grup | w kolejce |
 | 166 | Subskrypcja wysokiej jakości herbaty do biur | w kolejce |
-| 167 | Zestawy posiłków o niskim indeksie glikemicznym dla zapracowanych | w kolejce |
+| 167 | [Zestawy posiłków o niskim indeksie glikemicznym dla zapracowanych](ch0167.md) | przetłumaczony |
 | 168 | Dobór napojów w puszkach do środowisk pracy umysłowej | w kolejce |
 | 169 | Subskrypcyjny podcast dla geeków | w kolejce |
 | 170 | Praktyczny kurs angielskiego technicznego dla programistów | w kolejce |
