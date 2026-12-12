@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 265 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 268 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -261,7 +261,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 259 | [Projektowanie i dystrybucja ikon z wektoryzacją AI](ch0259.md) | przetłumaczony |
 | 260 | [Silnik SEO oparty na encjach i grafie wiedzy](ch0260.md) | przetłumaczony |
 | 261 | [Precyzyjne rolnictwo z obrazowaniem hiperspektralnym i AI](ch0261.md) | przetłumaczony |
-| 262 | Pokazy dronów oparte na inteligencji roju | w kolejce |
+| 262 | [Pokazy dronów oparte na inteligencji roju](ch0262.md) | przetłumaczony |
 | 263 | Dynamiczna platforma handlowa (headless commerce i RL) | w kolejce |
 | 264 | Dane syntetyczne jako usługa (GAN i modele dyfuzyjne) | w kolejce |
 | 265 | Protokół inwestycji w startupy z reputacją on-chain | w kolejce |
@@ -282,7 +282,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 280 | [Obrona reputacji przed atakami w sieci](ch0280.md) | przetłumaczony |
 | 281 | [Platforma współpracy naukowej w AI ze śledzeniem eksperymentów](ch0281.md) | przetłumaczony |
 | 282 | [Arbitraż wiadomości giełdowych przez odkrywanie przyczynowości](ch0282.md) | przetłumaczony |
-| 283 | Wyszukiwanie okazji inwestycyjnych przez wnioskowanie na grafach | w kolejce |
+| 283 | [Wyszukiwanie okazji inwestycyjnych przez wnioskowanie na grafach](ch0283.md) | przetłumaczony |
 | 284 | Doradztwo dla marek z cyfrowym bliźniakiem sklepu | w kolejce |
 | 285 | W pełni automatyczna platforma reklamowa „marketing jako kod” | w kolejce |
 | 286 | Silnik ruchu dla twórców długich filmów z semantycznym cięciem | w kolejce |
@@ -302,7 +302,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 300 | Cyfrowy bliźniak łańcucha chłodniczego dla przemysłu | w kolejce |
 | 301 | Inkubator z automatyczną analizą due diligence startupów AI | w kolejce |
 | 302 | [Standaryzacja sieci kawiarni specialty](ch0302.md) | przetłumaczony |
-| 303 | Platforma prognoz dla franczyzy napojów | w kolejce |
+| 303 | [Platforma prognoz dla franczyzy napojów](ch0303.md) | przetłumaczony |
 | 304 | Wieloagentowa platforma analiz inwestycyjnych | w kolejce |
 | 305 | Platforma kredytowa z danymi alternatywnymi | w kolejce |
 | 306 | Wykrywanie nietypowych zachowań seniorów w domu z AI na brzegu sieci | w kolejce |
