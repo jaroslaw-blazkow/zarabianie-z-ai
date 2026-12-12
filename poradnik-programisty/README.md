@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 227 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 242 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -164,8 +164,8 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 162 | [Dostawy z kontrolą temperatury dla drogiej żywności i leków](ch0162.md) | przetłumaczony |
 | 163 | [Konfiguracja i serwis robotów sprzątających w domach geeków](ch0163.md) | przetłumaczony |
 | 164 | [Ubezpieczone dostawy lokalne elektroniki i cennych przedmiotów](ch0164.md) | przetłumaczony |
-| 165 | Automatyczne jadłospisy dla osób na redukcji i wybranych grup | w kolejce |
-| 166 | Subskrypcja wysokiej jakości herbaty do biur | w kolejce |
+| 165 | [Automatyczne jadłospisy dla osób na redukcji i wybranych grup](ch0165.md) | przetłumaczony |
+| 166 | [Subskrypcja wysokiej jakości herbaty do biur](ch0166.md) | przetłumaczony |
 | 167 | [Zestawy posiłków o niskim indeksie glikemicznym dla zapracowanych](ch0167.md) | przetłumaczony |
 | 168 | [Dobór napojów w puszkach do środowisk pracy umysłowej](ch0168.md) | przetłumaczony |
 | 169 | [Subskrypcyjny podcast dla geeków](ch0169.md) | przetłumaczony |
@@ -184,9 +184,9 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 182 | [Automatyzacja wiz dla cyfrowych nomadów i zgodność z przepisami](ch0182.md) | przetłumaczony |
 | 183 | [Usługi wizowe dla talentów AI i specjalistów technicznych](ch0183.md) | przetłumaczony |
 | 184 | [Usługi rekrutacji na studia zagraniczne z automatyzacją dokumentów AI](ch0184.md) | przetłumaczony |
-| 185 | Doradztwo cyfrowe i CTO na część etatu (Fractional CTO) dla MŚP | w kolejce |
-| 186 | Automatyzacja LaTeX i dopracowanie artykułów naukowych | w kolejce |
-| 187 | Platforma wykrywania treści AI i śledzenia znaków wodnych | w kolejce |
+| 185 | [Doradztwo cyfrowe i CTO na część etatu (Fractional CTO) dla MŚP](ch0185.md) | przetłumaczony |
+| 186 | [Automatyzacja LaTeX i dopracowanie artykułów naukowych](ch0186.md) | przetłumaczony |
+| 187 | [Platforma wykrywania treści AI i śledzenia znaków wodnych](ch0187.md) | przetłumaczony |
 | 188 | Arbitraż prywatnej mocy obliczeniowej GPU (DePIN i serverless) | w kolejce |
 | 189 | [Zarządzanie domenami z prognozą nowych trendów przez AI](ch0189.md) | przetłumaczony |
 | 190 | [Hub integracji API i kojarzenia firm B2B w branżach](ch0190.md) | przetłumaczony |
@@ -202,9 +202,9 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 200 | [SaaS do realistycznych zdjęć produktów (3D Gaussian Splatting i AI)](ch0200.md) | przetłumaczony |
 | 201 | [Platforma crowdsourcingu oznaczeń eksperckich do RLHF](ch0201.md) | przetłumaczony |
 | 202 | [Zarządzana baza wektorowa dla RAG](ch0202.md) | przetłumaczony |
-| 203 | Platforma współpracy dla doświadczonych specjalistów i CTO na część etatu | w kolejce |
-| 204 | Audyt strategii cyfrowej dla MŚP z agentami AI | w kolejce |
-| 205 | Silnik licytacji reklam w czasie rzeczywistym (RTB) z uczeniem ze wzmocnieniem | w kolejce |
+| 203 | [Platforma współpracy dla doświadczonych specjalistów i CTO na część etatu](ch0203.md) | przetłumaczony |
+| 204 | [Audyt strategii cyfrowej dla MŚP z agentami AI](ch0204.md) | przetłumaczony |
+| 205 | [Silnik licytacji reklam w czasie rzeczywistym (RTB) z uczeniem ze wzmocnieniem](ch0205.md) | przetłumaczony |
 | 206 | Monitoring nastrojów konsumentów w branży z analizą semantyczną | w kolejce |
 | 207 | Biżuteria generatywna i dzieła sztuki z AI i druku 3D | w kolejce |
 | 208 | Przejrzysta platforma logistyki międzynarodowej z agregacją API | w kolejce |
@@ -222,8 +222,8 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 220 | [Marketing jako kod: automatyzacja wzrostu marki](ch0220.md) | przetłumaczony |
 | 221 | [Prognozowanie arbitrażu cenowego w handlu międzynarodowym](ch0221.md) | przetłumaczony |
 | 222 | [Automatyzacja zakupów mediowych i weryfikacja konwersji influencerów](ch0222.md) | przetłumaczony |
-| 223 | Pozyskiwanie klientów z reklam w wyszukiwarce z pomocą AI | w kolejce |
-| 224 | Protokół P2P do wymiany wartości na smart kontraktach | w kolejce |
+| 223 | [Pozyskiwanie klientów z reklam w wyszukiwarce z pomocą AI](ch0223.md) | przetłumaczony |
+| 224 | [Protokół P2P do wymiany wartości na smart kontraktach](ch0224.md) | przetłumaczony |
 | 225 | Pozyskiwanie klientów jak handel algorytmiczny | w kolejce |
 | 226 | Własna platforma DSP dla reklamy programmatic w branży | w kolejce |
 | 227 | Platforma SSP z dynamicznym ustalaniem cen ruchu | w kolejce |
@@ -246,16 +246,16 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 244 | [Układy AI na brzegu sieci (YOLO, kwantyzacja na NPU)](ch0244.md) | przetłumaczony |
 | 245 | [Strojenie wydajności koparek kryptowalut z AI](ch0245.md) | przetłumaczony |
 | 246 | [Silnik alfa do handlu ilościowego (rachunek stochastyczny, HFT)](ch0246.md) | przetłumaczony |
-| 247 | Silnik arbitrażu z eksploracją danych i API łańcuchów dostaw | w kolejce |
-| 248 | Programowa dystrybucja krótkich seriali w modelu CPS | w kolejce |
-| 249 | Od transmisji na żywo do „cyfrowej siły roboczej” AI | w kolejce |
+| 247 | [Silnik arbitrażu z eksploracją danych i API łańcuchów dostaw](ch0247.md) | przetłumaczony |
+| 248 | [Programowa dystrybucja krótkich seriali w modelu CPS](ch0248.md) | przetłumaczony |
+| 249 | [Od transmisji na żywo do „cyfrowej siły roboczej” AI](ch0249.md) | przetłumaczony |
 | 250 | Zdecentralizowana bramka e-commerce oparta na zainteresowaniach | w kolejce |
 | 251 | Analiza ruchu i zachowań w centrach handlowych (YOLOv10) | w kolejce |
 | 252 | Zautomatyzowana fabryka treści dla twórców | w kolejce |
 | 253 | Przewidywanie klikalności reklam (CTR) modelem ViT | w kolejce |
 | 254 | Wywiad o zagrożeniach na grafowej bazie danych | w kolejce |
-| 255 | Interaktywna powieść bez końca z RAG i agentami | w kolejce |
-| 256 | Galeria tapet o wysokiej estetyce (LAION-Aesthetics) | w kolejce |
+| 255 | [Interaktywna powieść bez końca z RAG i agentami](ch0255.md) | przetłumaczony |
+| 256 | [Galeria tapet o wysokiej estetyce (LAION-Aesthetics)](ch0256.md) | przetłumaczony |
 | 257 | Platforma komponentów UI typu „projekt to kod” | w kolejce |
 | 258 | Dynamiczne tapety pulpitu dla geeków (WebGL, shadery) | w kolejce |
 | 259 | Projektowanie i dystrybucja ikon z wektoryzacją AI | w kolejce |
