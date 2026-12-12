@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 251 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 265 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -206,9 +206,9 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 204 | [Audyt strategii cyfrowej dla MŚP z agentami AI](ch0204.md) | przetłumaczony |
 | 205 | [Silnik licytacji reklam w czasie rzeczywistym (RTB) z uczeniem ze wzmocnieniem](ch0205.md) | przetłumaczony |
 | 206 | [Monitoring nastrojów konsumentów w branży z analizą semantyczną](ch0206.md) | przetłumaczony |
-| 207 | Biżuteria generatywna i dzieła sztuki z AI i druku 3D | w kolejce |
-| 208 | Przejrzysta platforma logistyki międzynarodowej z agregacją API | w kolejce |
-| 209 | Zarządzanie logistyką z wieloma agentami i optymalizacją tras | w kolejce |
+| 207 | [Biżuteria generatywna i dzieła sztuki z AI i druku 3D](ch0207.md) | przetłumaczony |
+| 208 | [Przejrzysta platforma logistyki międzynarodowej z agregacją API](ch0208.md) | przetłumaczony |
+| 209 | [Zarządzanie logistyką z wieloma agentami i optymalizacją tras](ch0209.md) | przetłumaczony |
 | 210 | [Odzyskiwanie danych w czystym laboratorium i naprawa na poziomie układów](ch0210.md) | przetłumaczony |
 | 211 | [Zarządzanie majątkiem oparte na danych i strategiach ilościowych](ch0211.md) | przetłumaczony |
 | 212 | [Prowadzenie marek D2C w architekturze headless commerce](ch0212.md) | przetłumaczony |
@@ -226,8 +226,8 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 224 | [Protokół P2P do wymiany wartości na smart kontraktach](ch0224.md) | przetłumaczony |
 | 225 | [Pozyskiwanie klientów jak handel algorytmiczny](ch0225.md) | przetłumaczony |
 | 226 | [Własna platforma DSP dla reklamy programmatic w branży](ch0226.md) | przetłumaczony |
-| 227 | Platforma SSP z dynamicznym ustalaniem cen ruchu | w kolejce |
-| 228 | Zaufana wymiana danych: dowody z wiedzą zerową i uczenie federacyjne | w kolejce |
+| 227 | [Platforma SSP z dynamicznym ustalaniem cen ruchu](ch0227.md) | przetłumaczony |
+| 228 | [Zaufana wymiana danych: dowody z wiedzą zerową i uczenie federacyjne](ch0228.md) | przetłumaczony |
 | 229 | [Platforma CDP i automatyzacja marketingu do własnej bazy klientów](ch0229.md) | przetłumaczony |
 | 230 | [Silnik wzrostu ASO z monitoringiem algorytmów App Store](ch0230.md) | przetłumaczony |
 | 231 | [Od licytacji w czasie rzeczywistym do automatycznych kampanii AI](ch0231.md) | przetłumaczony |
@@ -251,16 +251,16 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 249 | [Od transmisji na żywo do „cyfrowej siły roboczej” AI](ch0249.md) | przetłumaczony |
 | 250 | [Zdecentralizowana bramka e-commerce oparta na zainteresowaniach](ch0250.md) | przetłumaczony |
 | 251 | [Analiza ruchu i zachowań w centrach handlowych (YOLOv10)](ch0251.md) | przetłumaczony |
-| 252 | Zautomatyzowana fabryka treści dla twórców | w kolejce |
-| 253 | Przewidywanie klikalności reklam (CTR) modelem ViT | w kolejce |
-| 254 | Wywiad o zagrożeniach na grafowej bazie danych | w kolejce |
+| 252 | [Zautomatyzowana fabryka treści dla twórców](ch0252.md) | przetłumaczony |
+| 253 | [Przewidywanie klikalności reklam (CTR) modelem ViT](ch0253.md) | przetłumaczony |
+| 254 | [Wywiad o zagrożeniach na grafowej bazie danych](ch0254.md) | przetłumaczony |
 | 255 | [Interaktywna powieść bez końca z RAG i agentami](ch0255.md) | przetłumaczony |
 | 256 | [Galeria tapet o wysokiej estetyce (LAION-Aesthetics)](ch0256.md) | przetłumaczony |
 | 257 | [Platforma komponentów UI typu „projekt to kod”](ch0257.md) | przetłumaczony |
 | 258 | [Dynamiczne tapety pulpitu dla geeków (WebGL, shadery)](ch0258.md) | przetłumaczony |
-| 259 | Projektowanie i dystrybucja ikon z wektoryzacją AI | w kolejce |
-| 260 | Silnik SEO oparty na encjach i grafie wiedzy | w kolejce |
-| 261 | Precyzyjne rolnictwo z obrazowaniem hiperspektralnym i AI | w kolejce |
+| 259 | [Projektowanie i dystrybucja ikon z wektoryzacją AI](ch0259.md) | przetłumaczony |
+| 260 | [Silnik SEO oparty na encjach i grafie wiedzy](ch0260.md) | przetłumaczony |
+| 261 | [Precyzyjne rolnictwo z obrazowaniem hiperspektralnym i AI](ch0261.md) | przetłumaczony |
 | 262 | Pokazy dronów oparte na inteligencji roju | w kolejce |
 | 263 | Dynamiczna platforma handlowa (headless commerce i RL) | w kolejce |
 | 264 | Dane syntetyczne jako usługa (GAN i modele dyfuzyjne) | w kolejce |
@@ -280,8 +280,8 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 278 | Orkiestracja różnorodnych robotów (ROS) | w kolejce |
 | 279 | Zarządzanie łańcuchem chłodniczym gotowych dań z IoT | w kolejce |
 | 280 | [Obrona reputacji przed atakami w sieci](ch0280.md) | przetłumaczony |
-| 281 | Platforma współpracy naukowej w AI ze śledzeniem eksperymentów | w kolejce |
-| 282 | Arbitraż wiadomości giełdowych przez odkrywanie przyczynowości | w kolejce |
+| 281 | [Platforma współpracy naukowej w AI ze śledzeniem eksperymentów](ch0281.md) | przetłumaczony |
+| 282 | [Arbitraż wiadomości giełdowych przez odkrywanie przyczynowości](ch0282.md) | przetłumaczony |
 | 283 | Wyszukiwanie okazji inwestycyjnych przez wnioskowanie na grafach | w kolejce |
 | 284 | Doradztwo dla marek z cyfrowym bliźniakiem sklepu | w kolejce |
 | 285 | W pełni automatyczna platforma reklamowa „marketing jako kod” | w kolejce |
@@ -301,7 +301,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 299 | Obsługa klienta z wieloma agentami i RAG | w kolejce |
 | 300 | Cyfrowy bliźniak łańcucha chłodniczego dla przemysłu | w kolejce |
 | 301 | Inkubator z automatyczną analizą due diligence startupów AI | w kolejce |
-| 302 | Standaryzacja sieci kawiarni specialty | w kolejce |
+| 302 | [Standaryzacja sieci kawiarni specialty](ch0302.md) | przetłumaczony |
 | 303 | Platforma prognoz dla franczyzy napojów | w kolejce |
 | 304 | Wieloagentowa platforma analiz inwestycyjnych | w kolejce |
 | 305 | Platforma kredytowa z danymi alternatywnymi | w kolejce |
