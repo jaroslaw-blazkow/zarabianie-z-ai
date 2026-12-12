@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 74 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 87 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -24,15 +24,15 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 20 | [Zarabianie na cyfryzacji tradycyjnych fabryk wychodzących na rynki zagraniczne](ch0020.md) | przetłumaczony |
 | 21 | [Zarabianie na marketingu afiliacyjnym opartym na wiedzy technicznej](ch0021.md) | przetłumaczony |
 | 22 | [Zarabianie na podnajmie i precyzyjnym prowadzeniu apartamentów krótkoterminowych](ch0022.md) | przetłumaczony |
-| 23 | Zarabianie na niszowym katalogu narzędzi AI | w kolejce |
+| 23 | [Zarabianie na niszowym katalogu narzędzi AI](ch0023.md) | przetłumaczony |
 | 24 | [Zarabianie na precyzyjnie prowadzonym własnym sklepie internetowym](ch0024.md) | przetłumaczony |
 | 25 | [Zarabianie na usługach API](ch0025.md) | przetłumaczony |
 | 26 | [Zarabianie na lokalnych szkoleniach stacjonarnych](ch0026.md) | przetłumaczony |
 | 27 | [Zarabianie na licencjonowaniu niszowych gier z Japonii i Korei z pełną lokalizacją](ch0027.md) | przetłumaczony |
 | 28 | [Zarabianie na małej agencji twórców w niszy](ch0028.md) | przetłumaczony |
 | 29 | [Zarabianie na sprzedaży podczas transmisji na żywo](ch0029.md) | przetłumaczony |
-| 30 | Zarabianie na blogu o ruchach kadrowych w dużych firmach technologicznych | w kolejce |
-| 31 | Zarabianie na tanich serialach AI generowanych z obrazów | w kolejce |
+| 30 | [Zarabianie na blogu o ruchach kadrowych w dużych firmach technologicznych](ch0030.md) | przetłumaczony |
+| 31 | [Zarabianie na tanich serialach AI generowanych z obrazów](ch0031.md) | przetłumaczony |
 | 32 | [Zarabianie na krótkich serialach z AI tekst-wideo](ch0032.md) | przetłumaczony |
 | 33 | [Zarabianie na zautomatyzowanym podcaście AI](ch0033.md) | przetłumaczony |
 | 34 | [Zarabianie na SDK i oprogramowaniu pośredniczącym dla dużych modeli](ch0034.md) | przetłumaczony |
@@ -40,35 +40,35 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 36 | [Zarabianie na usługach randkowych, które usuwają asymetrię informacji](ch0036.md) | przetłumaczony |
 | 37 | [Zarabianie na usługach pogrzebowych dla zwierząt](ch0037.md) | przetłumaczony |
 | 38 | [Zarabianie na usługach towarzyszenia na miejscu](ch0038.md) | przetłumaczony |
-| 39 | Zarabianie na towarzyszeniu pacjentom w szpitalu | w kolejce |
+| 39 | [Zarabianie na towarzyszeniu pacjentom w szpitalu](ch0039.md) | przetłumaczony |
 | 40 | [Zarabianie na wsparciu w szukaniu pracy](ch0040.md) | przetłumaczony |
 | 41 | [Zarabianie na usługach contentowych dla startupów](ch0041.md) | przetłumaczony |
 | 42 | [Zarabianie na ruchu do usług finansowych](ch0042.md) | przetłumaczony |
 | 43 | [Zarabianie na tworzeniu stron mobilnych na zlecenie](ch0043.md) | przetłumaczony |
 | 45 | [Zarabianie na sklepie bez magazynu (dropshipping)](ch0045.md) | przetłumaczony |
 | 46 | [Zarabianie na precyzyjnie prowadzonym sklepie z kolekcjonerskimi zabawkami](ch0046.md) | przetłumaczony |
-| 47 | Zarabianie na usługach giełdowych i finansowych: tani start i powtarzalna sprzedaż | w kolejce |
-| 48 | Zarabianie na niszowym produkcie SaaS | w kolejce |
+| 47 | [Zarabianie na usługach giełdowych i finansowych: tani start i powtarzalna sprzedaż](ch0047.md) | przetłumaczony |
+| 48 | [Zarabianie na niszowym produkcie SaaS](ch0048.md) | przetłumaczony |
 | 49 | [Zarabianie na niszowym SaaS dla działów HR](ch0049.md) | przetłumaczony |
 | 50 | [Zarabianie na branżowym SaaS typu ERP](ch0050.md) | przetłumaczony |
 | 51 | [Zarabianie na niszowym rankingu narzędzi AI](ch0051.md) | przetłumaczony |
 | 52 | [Zarabianie na kompleksowej organizacji konferencji](ch0052.md) | przetłumaczony |
 | 53 | [Zarabianie na niszowej aplikacji AI do wsparcia emocjonalnego](ch0053.md) | przetłumaczony |
 | 54 | [Zarabianie na odsprzedaży chmury i usługach technicznych](ch0054.md) | przetłumaczony |
-| 55 | Zarabianie na budowie sklepów internetowych dla małych firm | w kolejce |
-| 56 | Zarabianie na usługach psychologicznych | w kolejce |
+| 55 | [Zarabianie na budowie sklepów internetowych dla małych firm](ch0055.md) | przetłumaczony |
+| 56 | [Zarabianie na usługach psychologicznych](ch0056.md) | przetłumaczony |
 | 57 | [Zarabianie na niszowej społeczności i usługach dla osób LGBT](ch0057.md) | przetłumaczony |
 | 58 | [Zarabianie na tworzeniu gier niezależnych](ch0058.md) | przetłumaczony |
 | 59 | [Zarabianie na aplikacji do notatek z podróży](ch0059.md) | przetłumaczony |
 | 60 | [Zarabianie na niszowym serwisie streamingowym](ch0060.md) | przetłumaczony |
 | 61 | [Zarabianie na tanich mini-grach](ch0061.md) | przetłumaczony |
 | 62 (f) | [Zarabianie na niszowych mini-aplikacjach](ch0062-f.md) | przetłumaczony |
-| 63 | Kawiarnia dla cyfrowych nomadów: model zarobku i tanie prowadzenie | w kolejce |
+| 63 | [Kawiarnia dla cyfrowych nomadów: model zarobku i tanie prowadzenie](ch0063.md) | przetłumaczony |
 | 64 | [Jak programista może zarabiać na sprzedaży przez krótkie wideo: od treści do monetyzacji](ch0064.md) | przetłumaczony |
 | 65 | [Jak programista może zarabiać na usługach infrastruktury Web3](ch0065.md) | przetłumaczony |
 | 66 | [Jak programista może zarabiać na narzędziach open source](ch0066.md) | przetłumaczony |
 | 67 | [Jak programista może zarabiać na platformie DevOps](ch0067.md) | przetłumaczony |
-| 68 | Usługi infrastruktury dla gier: obiecujący dodatkowy dochód programisty | w kolejce |
+| 68 | [Usługi infrastruktury dla gier: obiecujący dodatkowy dochód programisty](ch0068.md) | przetłumaczony |
 | 69 | [Jak zarabiać na platformie łączącej twórców z reklamodawcami](ch0069.md) | przetłumaczony |
 | 70 | [Jak zarabiać na SDK sieci reklamowej: od startu do retencji](ch0070.md) | przetłumaczony |
 | 71 | [Jak programista może zarabiać na bazie danych open source](ch0071.md) | przetłumaczony |
@@ -84,13 +84,13 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 81 | [Jak zarabiać na biurze rachunkowym](ch0081.md) | przetłumaczony |
 | 82 | [Jak zarabiać na darmowej platformie z powieściami](ch0082.md) | przetłumaczony |
 | 83 | [Pensjonat przy atrakcji turystycznej: od startu do stabilnego zysku](ch0083.md) | przetłumaczony |
-| 84 | Franczyza herbaciarni (bubble tea): tani zysk i wysoka retencja | w kolejce |
-| 85 | Jak stabilnie zarabiać na sieci restauracji: od jednego lokalu do sieci | w kolejce |
+| 84 | [Franczyza herbaciarni (bubble tea): tani zysk i wysoka retencja](ch0084.md) | przetłumaczony |
+| 85 | [Jak stabilnie zarabiać na sieci restauracji: od jednego lokalu do sieci](ch0085.md) | przetłumaczony |
 | 86 | Kampanie reklamowe dla mini-gier: od zera do zarobku | w kolejce |
 | 87 | Kampanie reklamowe dla mini-aplikacji: tani dodatkowy dochód programisty | w kolejce |
 | 88 | Łączenie firm ze studentami: dodatkowy dochód z niskim progiem wejścia | w kolejce |
 | 89 | Zarabianie na produkcji filmów: tani start dla początkujących | w kolejce |
-| 90 | Zarabianie na produkcji muzyki: od startu do wysokiej retencji | w kolejce |
+| 90 | [Zarabianie na produkcji muzyki: od startu do wysokiej retencji](ch0090.md) | przetłumaczony |
 | 91 | Platforma łącząca trenerów personalnych z klientami | w kolejce |
 | 92 | Jak legalnie zarabiać na platformie drobnych pożyczek | w kolejce |
 | 93 | Jak zarabiać na platformie handlu rzeczami używanymi | w kolejce |
