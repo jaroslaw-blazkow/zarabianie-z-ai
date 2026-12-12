@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 124 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 128 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -99,7 +99,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 96 | [Kojarzenie startupów z inwestorami: logika zarobku i praktyka](ch0096.md) | przetłumaczony |
 | 97 | [Dodatkowy dochód programisty: prowadzenie kampanii w Google i na Facebooku](ch0097.md) | przetłumaczony |
 | 98 | [Zarabianie na pozyskiwaniu rejestracji dla reklamodawców](ch0098.md) | przetłumaczony |
-| 99 | Jak zarabiać na „boostingu” w grach (granie na zlecenie) | w kolejce |
+| 99 | [Jak zarabiać na „boostingu” w grach (granie na zlecenie)](ch0099.md) | przetłumaczony |
 | 100 | [Jak programista może zarabiać na inwestowaniu w krótkie seriale](ch0100.md) | przetłumaczony |
 | 101 | [Niezależne mini-gry: od podstaw do zysku](ch0101.md) | przetłumaczony |
 | 102 | [Prowadzenie kampanii reklamowych za granicą: lekki biznes i pozyskiwanie klientów](ch0102.md) | przetłumaczony |
@@ -122,9 +122,9 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 119 | [Giełda chińska (akcje A): przewaga informacyjna i przewaga oczekiwań](ch0119.md) | przetłumaczony |
 | 120 | [AIGC: społeczność do udostępniania obrazów, która zarabia](ch0120.md) | przetłumaczony |
 | 121 | [Dochodowa społeczność z obrazami AI od zera](ch0121.md) | przetłumaczony |
-| 122 | Odsprzedaż usług chmurowych: od startu do wysokiej retencji | w kolejce |
+| 122 | [Odsprzedaż usług chmurowych: od startu do wysokiej retencji](ch0122.md) | przetłumaczony |
 | 123 | [Kursy przygotowujące do egzaminów: od zera do zarabiania na wiedzy](ch0123.md) | przetłumaczony |
-| 124 | Biuro rachunkowe: tani start, pozyskiwanie klientów i wysoka retencja | w kolejce |
+| 124 | [Biuro rachunkowe: tani start, pozyskiwanie klientów i wysoka retencja](ch0124.md) | przetłumaczony |
 | 125 | Stacjonarny klub gier planszowych: przewaga dzięki technologii | w kolejce |
 | 126 | Agencja reklamowa bez dużych nakładów: „kopalnia złota” programisty | w kolejce |
 | 127 | Pierwszy krok do życia cyfrowego nomady: drogie, indywidualne plany podróży | w kolejce |
@@ -145,7 +145,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 143 | Domeny o wysokiej wartości i arbitraż aktywów wirtualnych | w kolejce |
 | 144 | [Marketing afiliacyjny w IT i polecanie SaaS](ch0144.md) | przetłumaczony |
 | 145 | [Wirtualny asystent oparty na AI jako usługa](ch0145.md) | przetłumaczony |
-| 146 | Analiza danych biznesowych dla małych i średnich firm | w kolejce |
+| 146 | [Analiza danych biznesowych dla małych i średnich firm](ch0146.md) | przetłumaczony |
 | 147 | Etyczny hacking (bug bounty) i zabezpieczanie małych firm | w kolejce |
 | 148 | Projekty i montaż inteligentnego domu | w kolejce |
 | 149 | Spersonalizowane plany zdrowotne na podstawie danych z urządzeń | w kolejce |
