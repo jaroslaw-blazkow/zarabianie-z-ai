@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 348 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 370 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -337,21 +337,21 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 335 | [Platforma rzeczy używanych z oceną stanu przez AI i dynamiczną ceną](ch0335.md) | przetłumaczony |
 | 336 | [CTF jako usługa i platforma bug bounty](ch0336.md) | przetłumaczony |
 | 337 | [Platforma cyfrowego due diligence startupów AI](ch0337.md) | przetłumaczony |
-| 338 | Rozliczenia w międzynarodowym łańcuchu dostaw z dowodami ZK | w kolejce |
-| 339 | Platforma oznaczania danych RLHF i dystrybucji modeli | w kolejce |
-| 340 | Zarządzanie marką gwiazdy i biblioteką praw autorskich (DAO) | w kolejce |
-| 341 | Platforma krótkich seriali z generowanym wideo i interaktywną fabułą | w kolejce |
-| 342 | SDK do interaktywnych transmisji na żywo (WebRTC) | w kolejce |
+| 338 | [Rozliczenia w międzynarodowym łańcuchu dostaw z dowodami ZK](ch0338.md) | przetłumaczony |
+| 339 | [Platforma oznaczania danych RLHF i dystrybucji modeli](ch0339.md) | przetłumaczony |
+| 340 | [Zarządzanie marką gwiazdy i biblioteką praw autorskich (DAO)](ch0340.md) | przetłumaczony |
+| 341 | [Platforma krótkich seriali z generowanym wideo i interaktywną fabułą](ch0341.md) | przetłumaczony |
+| 342 | [SDK do interaktywnych transmisji na żywo (WebRTC)](ch0342.md) | przetłumaczony |
 | 343 | [DAO kierowców przewozów na aplikację](ch0343.md) | przetłumaczony |
 | 344 | [Platforma dostaw natychmiastowych z optymalizacją przestrzenną](ch0344.md) | przetłumaczony |
 | 345 | [Platforma wiedzy z „dowodem uważnej lektury”](ch0345.md) | przetłumaczony |
 | 346 | [Cyfrowy bliźniak nieruchomości ze skanowaniem 3D](ch0346.md) | przetłumaczony |
-| 347 | Platforma dla często latających: optymalizacja punktów i usługi concierge | w kolejce |
-| 348 | Inkubator komiksów ze spójnymi postaciami AI i prawami w Web3 | w kolejce |
-| 349 | Protokół „mózgu kampusu” z uczeniem federacyjnym | w kolejce |
-| 350 | Trener personalny online z rozpoznawaniem ruchu | w kolejce |
-| 351 | Sponsoring sztuki generatywnej (DAO i NFT) | w kolejce |
-| 352 | Platforma wywiadu inwestycyjnego z danymi alternatywnymi | w kolejce |
+| 347 | [Platforma dla często latających: optymalizacja punktów i usługi concierge](ch0347.md) | przetłumaczony |
+| 348 | [Inkubator komiksów ze spójnymi postaciami AI i prawami w Web3](ch0348.md) | przetłumaczony |
+| 349 | [Protokół „mózgu kampusu” z uczeniem federacyjnym](ch0349.md) | przetłumaczony |
+| 350 | [Trener personalny online z rozpoznawaniem ruchu](ch0350.md) | przetłumaczony |
+| 351 | [Sponsoring sztuki generatywnej (DAO i NFT)](ch0351.md) | przetłumaczony |
+| 352 | [Platforma wywiadu inwestycyjnego z danymi alternatywnymi](ch0352.md) | przetłumaczony |
 | 353 | Głosowy towarzysz AI i opieka zdrowotna dla seniorów | w kolejce |
 | 354 | Dystrybucja biletów NFT z tantiemami z rynku wtórnego | w kolejce |
 | 355 | Platforma krótkich seriali z AI do scenariuszy i castingu | w kolejce |
@@ -368,12 +368,12 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 366 | [Platforma generatywnych zasobów 3D](ch0366.md) | przetłumaczony |
 | 367 | [Cyfrowy program lojalnościowy z tokenami niezbywalnymi (SBT)](ch0367.md) | przetłumaczony |
 | 368 | [Marketing AR z poszukiwaniem skarbów w terenie](ch0368.md) | przetłumaczony |
-| 369 | Wprowadzanie gier anime na rynki zagraniczne z audytem losowań | w kolejce |
-| 370 | Kontekstowe lokowanie reklam w treściach wideo | w kolejce |
-| 371 | SaaS dla społeczności fanów anime, komiksów i gier | w kolejce |
-| 372 | Lokalizacja AI i automatyczne napisy dla marek wychodzących za granicę | w kolejce |
-| 373 | Tworzenie doświadczeń przestrzennych w erze Vision Pro | w kolejce |
-| 374 | Narzędzie do automatyzacji podcastów: zarabianie na „ekonomii ucha” | w kolejce |
+| 369 | [Wprowadzanie gier anime na rynki zagraniczne z audytem losowań](ch0369.md) | przetłumaczony |
+| 370 | [Kontekstowe lokowanie reklam w treściach wideo](ch0370.md) | przetłumaczony |
+| 371 | [SaaS dla społeczności fanów anime, komiksów i gier](ch0371.md) | przetłumaczony |
+| 372 | [Lokalizacja AI i automatyczne napisy dla marek wychodzących za granicę](ch0372.md) | przetłumaczony |
+| 373 | [Tworzenie doświadczeń przestrzennych w erze Vision Pro](ch0373.md) | przetłumaczony |
+| 374 | [Narzędzie do automatyzacji podcastów: zarabianie na „ekonomii ucha”](ch0374.md) | przetłumaczony |
 | 375 | SaaS do zarządzania parkiem biurowym i coworkingiem | w kolejce |
 | 376 | Kojarzenie par dla osób w średnim i starszym wieku | w kolejce |
 | 377 | Narzędzie do zarządzania niszową społecznością | w kolejce |
@@ -389,11 +389,11 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 387 | [Lokalizacja krótkich seriali przez AI na rynki zagraniczne](ch0387.md) | przetłumaczony |
 | 388 | [Przemysłowe tłumaczenie powieści internetowych przez AI](ch0388.md) | przetłumaczony |
 | 389 | [Narzędzie do lokalizacji gier na wiele języków](ch0389.md) | przetłumaczony |
-| 390 | Aplikacja do szukania towarzystwa na kampusie | w kolejce |
-| 391 | System do zarządzania lokalnymi grupami zainteresowań | w kolejce |
-| 392 | Mapa coworkingów dla cyfrowych nomadów | w kolejce |
-| 393 | Dziennik emocji z AI | w kolejce |
-| 394 | Trener kariery AI i symulator rozmów kwalifikacyjnych | w kolejce |
+| 390 | [Aplikacja do szukania towarzystwa na kampusie](ch0390.md) | przetłumaczony |
+| 391 | [System do zarządzania lokalnymi grupami zainteresowań](ch0391.md) | przetłumaczony |
+| 392 | [Mapa coworkingów dla cyfrowych nomadów](ch0392.md) | przetłumaczony |
+| 393 | [Dziennik emocji z AI](ch0393.md) | przetłumaczony |
+| 394 | [Trener kariery AI i symulator rozmów kwalifikacyjnych](ch0394.md) | przetłumaczony |
 | 395 | Zestaw narzędzi automatyzacji dla solo-przedsiębiorców | w kolejce |
 | 396 | Panel dla właścicieli aut elektrycznych | w kolejce |
 | 397 | SaaS IoT do zarządzania automatami samoobsługowymi | w kolejce |
