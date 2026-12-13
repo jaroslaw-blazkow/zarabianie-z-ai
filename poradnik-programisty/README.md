@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 268 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 306 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -262,13 +262,13 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 260 | [Silnik SEO oparty na encjach i grafie wiedzy](ch0260.md) | przetłumaczony |
 | 261 | [Precyzyjne rolnictwo z obrazowaniem hiperspektralnym i AI](ch0261.md) | przetłumaczony |
 | 262 | [Pokazy dronów oparte na inteligencji roju](ch0262.md) | przetłumaczony |
-| 263 | Dynamiczna platforma handlowa (headless commerce i RL) | w kolejce |
-| 264 | Dane syntetyczne jako usługa (GAN i modele dyfuzyjne) | w kolejce |
-| 265 | Protokół inwestycji w startupy z reputacją on-chain | w kolejce |
-| 266 | Wieloczynnikowy silnik alfa dla rynku akcji | w kolejce |
-| 267 | Wycena obligacji i zarządzanie ryzykiem (sieci grafowe czasoprzestrzenne) | w kolejce |
-| 268 | Agent handlu wysokiej częstotliwości na kontraktach terminowych | w kolejce |
-| 269 | System zapobiegania włamaniom na eBPF | w kolejce |
+| 263 | [Dynamiczna platforma handlowa (headless commerce i RL)](ch0263.md) | przetłumaczony |
+| 264 | [Dane syntetyczne jako usługa (GAN i modele dyfuzyjne)](ch0264.md) | przetłumaczony |
+| 265 | [Protokół inwestycji w startupy z reputacją on-chain](ch0265.md) | przetłumaczony |
+| 266 | [Wieloczynnikowy silnik alfa dla rynku akcji](ch0266.md) | przetłumaczony |
+| 267 | [Wycena obligacji i zarządzanie ryzykiem (sieci grafowe czasoprzestrzenne)](ch0267.md) | przetłumaczony |
+| 268 | [Agent handlu wysokiej częstotliwości na kontraktach terminowych](ch0268.md) | przetłumaczony |
+| 269 | [System zapobiegania włamaniom na eBPF](ch0269.md) | przetłumaczony |
 | 270 | Asystent bezpieczeństwa SOAR z LLM | w kolejce |
 | 271 | Silnik alfa oparty na analizie ofert pracy | w kolejce |
 | 272 | Protokół społecznościowych zwrotów w tokenach | w kolejce |
@@ -283,13 +283,13 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 281 | [Platforma współpracy naukowej w AI ze śledzeniem eksperymentów](ch0281.md) | przetłumaczony |
 | 282 | [Arbitraż wiadomości giełdowych przez odkrywanie przyczynowości](ch0282.md) | przetłumaczony |
 | 283 | [Wyszukiwanie okazji inwestycyjnych przez wnioskowanie na grafach](ch0283.md) | przetłumaczony |
-| 284 | Doradztwo dla marek z cyfrowym bliźniakiem sklepu | w kolejce |
-| 285 | W pełni automatyczna platforma reklamowa „marketing jako kod” | w kolejce |
-| 286 | Silnik ruchu dla twórców długich filmów z semantycznym cięciem | w kolejce |
-| 287 | Sieć współpracy dostawców dla franczyzy herbaciarni | w kolejce |
-| 288 | Prognoza przychodów i wybór lokalizacji fast foodu z danych przestrzennych | w kolejce |
-| 289 | Wyszukiwarka ukrytych rabatów | w kolejce |
-| 290 | Wspólne tworzenie muzyki i motywacja przez prawa autorskie | w kolejce |
+| 284 | [Doradztwo dla marek z cyfrowym bliźniakiem sklepu](ch0284.md) | przetłumaczony |
+| 285 | [W pełni automatyczna platforma reklamowa „marketing jako kod”](ch0285.md) | przetłumaczony |
+| 286 | [Silnik ruchu dla twórców długich filmów z semantycznym cięciem](ch0286.md) | przetłumaczony |
+| 287 | [Sieć współpracy dostawców dla franczyzy herbaciarni](ch0287.md) | przetłumaczony |
+| 288 | [Prognoza przychodów i wybór lokalizacji fast foodu z danych przestrzennych](ch0288.md) | przetłumaczony |
+| 289 | [Wyszukiwarka ukrytych rabatów](ch0289.md) | przetłumaczony |
+| 290 | [Wspólne tworzenie muzyki i motywacja przez prawa autorskie](ch0290.md) | przetłumaczony |
 | 291 | Udziały w prawach do muzyki i płynność przez DeFi | w kolejce |
 | 292 | Generatywny planer wyjazdów integracyjnych | w kolejce |
 | 293 | Depozyt płatności za organizację wesel na smart kontraktach | w kolejce |
@@ -303,15 +303,15 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 301 | Inkubator z automatyczną analizą due diligence startupów AI | w kolejce |
 | 302 | [Standaryzacja sieci kawiarni specialty](ch0302.md) | przetłumaczony |
 | 303 | [Platforma prognoz dla franczyzy napojów](ch0303.md) | przetłumaczony |
-| 304 | Wieloagentowa platforma analiz inwestycyjnych | w kolejce |
-| 305 | Platforma kredytowa z danymi alternatywnymi | w kolejce |
-| 306 | Wykrywanie nietypowych zachowań seniorów w domu z AI na brzegu sieci | w kolejce |
-| 307 | Rozpoznawanie emocji i korekta zachowań zwierząt | w kolejce |
-| 308 | Automatyczny audyt zgodności przed wejściem na giełdę | w kolejce |
-| 309 | Platforma wzmocnienia widzenia dla okularów AI | w kolejce |
-| 310 | Platforma dostarczania VR z chmurami punktów 6DOF | w kolejce |
-| 311 | Protokół rozwoju i zarządzania marką fanów (DAO) | w kolejce |
-| 312 | Zarządzanie ryzykiem wyceny spółek z analizą nastrojów | w kolejce |
+| 304 | [Wieloagentowa platforma analiz inwestycyjnych](ch0304.md) | przetłumaczony |
+| 305 | [Platforma kredytowa z danymi alternatywnymi](ch0305.md) | przetłumaczony |
+| 306 | [Wykrywanie nietypowych zachowań seniorów w domu z AI na brzegu sieci](ch0306.md) | przetłumaczony |
+| 307 | [Rozpoznawanie emocji i korekta zachowań zwierząt](ch0307.md) | przetłumaczony |
+| 308 | [Automatyczny audyt zgodności przed wejściem na giełdę](ch0308.md) | przetłumaczony |
+| 309 | [Platforma wzmocnienia widzenia dla okularów AI](ch0309.md) | przetłumaczony |
+| 310 | [Platforma dostarczania VR z chmurami punktów 6DOF](ch0310.md) | przetłumaczony |
+| 311 | [Protokół rozwoju i zarządzania marką fanów (DAO)](ch0311.md) | przetłumaczony |
+| 312 | [Zarządzanie ryzykiem wyceny spółek z analizą nastrojów](ch0312.md) | przetłumaczony |
 | 313 | Zabawki kolekcjonerskie łączące świat fizyczny i cyfrowy (NFC) | w kolejce |
 | 314 | Bezpieczna społeczność LGBTQ+ z ochroną tożsamości | w kolejce |
 | 315 | Społeczność „dziennika zdrowia” zwierząt z rozpoznawaniem pozy | w kolejce |
@@ -322,10 +322,10 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 320 | Wirtualna przymierzalnia i inteligentna szafa z AI | w kolejce |
 | 321 | Protokół wynagradzania artystów przez fanów z odciskiem audio | w kolejce |
 | 322 | Przewidywanie viralowych krótkich wideo | w kolejce |
-| 323 | Społeczność kierowców z cyfrowym bliźniakiem stanu auta (OBD-II) | w kolejce |
-| 324 | Dopasowywanie w aplikacji randkowej na grafie preferencji | w kolejce |
-| 325 | Dynamiczna organizacja wspólnych kolacji w mieście | w kolejce |
-| 326 | Mapa cery dla branży kosmetycznej z segmentacją AI | w kolejce |
+| 323 | [Społeczność kierowców z cyfrowym bliźniakiem stanu auta (OBD-II)](ch0323.md) | przetłumaczony |
+| 324 | [Dopasowywanie w aplikacji randkowej na grafie preferencji](ch0324.md) | przetłumaczony |
+| 325 | [Dynamiczna organizacja wspólnych kolacji w mieście](ch0325.md) | przetłumaczony |
+| 326 | [Mapa cery dla branży kosmetycznej z segmentacją AI](ch0326.md) | przetłumaczony |
 | 327 | Protokół zaufania i rozliczeń w pracy dorywczej | w kolejce |
 | 328 | Ekosystem kampusu z uczeniem federacyjnym i ochroną prywatności | w kolejce |
 | 329 | Cyfrowy bliźniak mieszkania do projektowania i zakupów grupowych (3DGS) | w kolejce |
@@ -342,10 +342,10 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 340 | Zarządzanie marką gwiazdy i biblioteką praw autorskich (DAO) | w kolejce |
 | 341 | Platforma krótkich seriali z generowanym wideo i interaktywną fabułą | w kolejce |
 | 342 | SDK do interaktywnych transmisji na żywo (WebRTC) | w kolejce |
-| 343 | DAO kierowców przewozów na aplikację | w kolejce |
-| 344 | Platforma dostaw natychmiastowych z optymalizacją przestrzenną | w kolejce |
-| 345 | Platforma wiedzy z „dowodem uważnej lektury” | w kolejce |
-| 346 | Cyfrowy bliźniak nieruchomości ze skanowaniem 3D | w kolejce |
+| 343 | [DAO kierowców przewozów na aplikację](ch0343.md) | przetłumaczony |
+| 344 | [Platforma dostaw natychmiastowych z optymalizacją przestrzenną](ch0344.md) | przetłumaczony |
+| 345 | [Platforma wiedzy z „dowodem uważnej lektury”](ch0345.md) | przetłumaczony |
+| 346 | [Cyfrowy bliźniak nieruchomości ze skanowaniem 3D](ch0346.md) | przetłumaczony |
 | 347 | Platforma dla często latających: optymalizacja punktów i usługi concierge | w kolejce |
 | 348 | Inkubator komiksów ze spójnymi postaciami AI i prawami w Web3 | w kolejce |
 | 349 | Protokół „mózgu kampusu” z uczeniem federacyjnym | w kolejce |
@@ -364,10 +364,10 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 362 | Platforma wideo B2B z automatycznymi streszczeniami i klipami | w kolejce |
 | 363 | Platforma reklamowa z dynamiczną optymalizacją kreacji | w kolejce |
 | 364 | Inkubator marek: komiks w wideo i zarządzanie przez fanów | w kolejce |
-| 365 | „System operacyjny” wirtualnego idola z przechwytywaniem ruchu | w kolejce |
-| 366 | Platforma generatywnych zasobów 3D | w kolejce |
-| 367 | Cyfrowy program lojalnościowy z tokenami niezbywalnymi (SBT) | w kolejce |
-| 368 | Marketing AR z poszukiwaniem skarbów w terenie | w kolejce |
+| 365 | [„System operacyjny” wirtualnego idola z przechwytywaniem ruchu](ch0365.md) | przetłumaczony |
+| 366 | [Platforma generatywnych zasobów 3D](ch0366.md) | przetłumaczony |
+| 367 | [Cyfrowy program lojalnościowy z tokenami niezbywalnymi (SBT)](ch0367.md) | przetłumaczony |
+| 368 | [Marketing AR z poszukiwaniem skarbów w terenie](ch0368.md) | przetłumaczony |
 | 369 | Wprowadzanie gier anime na rynki zagraniczne z audytem losowań | w kolejce |
 | 370 | Kontekstowe lokowanie reklam w treściach wideo | w kolejce |
 | 371 | SaaS dla społeczności fanów anime, komiksów i gier | w kolejce |
@@ -386,9 +386,9 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 384 | Asystent dystrybucji krótkich seriali | w kolejce |
 | 385 | Generator wideo z fragmentów powieści | w kolejce |
 | 386 | Mini-aplikacja z poradnikami i rankingami do gier | w kolejce |
-| 387 | Lokalizacja krótkich seriali przez AI na rynki zagraniczne | w kolejce |
-| 388 | Przemysłowe tłumaczenie powieści internetowych przez AI | w kolejce |
-| 389 | Narzędzie do lokalizacji gier na wiele języków | w kolejce |
+| 387 | [Lokalizacja krótkich seriali przez AI na rynki zagraniczne](ch0387.md) | przetłumaczony |
+| 388 | [Przemysłowe tłumaczenie powieści internetowych przez AI](ch0388.md) | przetłumaczony |
+| 389 | [Narzędzie do lokalizacji gier na wiele języków](ch0389.md) | przetłumaczony |
 | 390 | Aplikacja do szukania towarzystwa na kampusie | w kolejce |
 | 391 | System do zarządzania lokalnymi grupami zainteresowań | w kolejce |
 | 392 | Mapa coworkingów dla cyfrowych nomadów | w kolejce |
