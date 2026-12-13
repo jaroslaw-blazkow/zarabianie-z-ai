@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 370 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 419 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -352,18 +352,18 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 350 | [Trener personalny online z rozpoznawaniem ruchu](ch0350.md) | przetłumaczony |
 | 351 | [Sponsoring sztuki generatywnej (DAO i NFT)](ch0351.md) | przetłumaczony |
 | 352 | [Platforma wywiadu inwestycyjnego z danymi alternatywnymi](ch0352.md) | przetłumaczony |
-| 353 | Głosowy towarzysz AI i opieka zdrowotna dla seniorów | w kolejce |
-| 354 | Dystrybucja biletów NFT z tantiemami z rynku wtórnego | w kolejce |
-| 355 | Platforma krótkich seriali z AI do scenariuszy i castingu | w kolejce |
-| 356 | Chmura dystrybucji mini-gier (WASM, play-to-earn) | w kolejce |
-| 357 | Dystrybucja muzyki z rozpoznawaniem głosu i prawami w Web3 | w kolejce |
-| 358 | Fabryka gadżetów anime z projektami AI i druku na żądanie | w kolejce |
-| 359 | Agent edukacyjny z mapą wiedzy i sokratejskim tutorem AI | w kolejce |
-| 360 | Platforma AI dla handlu z robotami kontrolującymi półki | w kolejce |
-| 361 | System operacyjny doświadczeń hotelowych z IoT i dynamicznymi cenami | w kolejce |
-| 362 | Platforma wideo B2B z automatycznymi streszczeniami i klipami | w kolejce |
-| 363 | Platforma reklamowa z dynamiczną optymalizacją kreacji | w kolejce |
-| 364 | Inkubator marek: komiks w wideo i zarządzanie przez fanów | w kolejce |
+| 353 | [Głosowy towarzysz AI i opieka zdrowotna dla seniorów](ch0353.md) | przetłumaczony |
+| 354 | [Dystrybucja biletów NFT z tantiemami z rynku wtórnego](ch0354.md) | przetłumaczony |
+| 355 | [Platforma krótkich seriali z AI do scenariuszy i castingu](ch0355.md) | przetłumaczony |
+| 356 | [Chmura dystrybucji mini-gier (WASM, play-to-earn)](ch0356.md) | przetłumaczony |
+| 357 | [Dystrybucja muzyki z rozpoznawaniem głosu i prawami w Web3](ch0357.md) | przetłumaczony |
+| 358 | [Fabryka gadżetów anime z projektami AI i druku na żądanie](ch0358.md) | przetłumaczony |
+| 359 | [Agent edukacyjny z mapą wiedzy i sokratejskim tutorem AI](ch0359.md) | przetłumaczony |
+| 360 | [Platforma AI dla handlu z robotami kontrolującymi półki](ch0360.md) | przetłumaczony |
+| 361 | [System operacyjny doświadczeń hotelowych z IoT i dynamicznymi cenami](ch0361.md) | przetłumaczony |
+| 362 | [Platforma wideo B2B z automatycznymi streszczeniami i klipami](ch0362.md) | przetłumaczony |
+| 363 | [Platforma reklamowa z dynamiczną optymalizacją kreacji](ch0363.md) | przetłumaczony |
+| 364 | [Inkubator marek: komiks w wideo i zarządzanie przez fanów](ch0364.md) | przetłumaczony |
 | 365 | [„System operacyjny” wirtualnego idola z przechwytywaniem ruchu](ch0365.md) | przetłumaczony |
 | 366 | [Platforma generatywnych zasobów 3D](ch0366.md) | przetłumaczony |
 | 367 | [Cyfrowy program lojalnościowy z tokenami niezbywalnymi (SBT)](ch0367.md) | przetłumaczony |
@@ -374,18 +374,18 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 372 | [Lokalizacja AI i automatyczne napisy dla marek wychodzących za granicę](ch0372.md) | przetłumaczony |
 | 373 | [Tworzenie doświadczeń przestrzennych w erze Vision Pro](ch0373.md) | przetłumaczony |
 | 374 | [Narzędzie do automatyzacji podcastów: zarabianie na „ekonomii ucha”](ch0374.md) | przetłumaczony |
-| 375 | SaaS do zarządzania parkiem biurowym i coworkingiem | w kolejce |
-| 376 | Kojarzenie par dla osób w średnim i starszym wieku | w kolejce |
-| 377 | Narzędzie do zarządzania niszową społecznością | w kolejce |
-| 378 | SaaS dla grupowych zakupów świeżej żywności w sąsiedztwie | w kolejce |
-| 379 | Narzędzie do organizacji wesel | w kolejce |
-| 380 | Branżowy SaaS dla salonów dla zwierząt i salonów paznokci | w kolejce |
-| 381 | Lokalne pozyskiwanie klientów dla sklepów stacjonarnych | w kolejce |
-| 382 | Tanie wdrożenia IoT w małych firmach | w kolejce |
-| 383 | Wspólne prowadzenie gier niezależnych i mini-gier jako aktywów | w kolejce |
-| 384 | Asystent dystrybucji krótkich seriali | w kolejce |
-| 385 | Generator wideo z fragmentów powieści | w kolejce |
-| 386 | Mini-aplikacja z poradnikami i rankingami do gier | w kolejce |
+| 375 | [SaaS do zarządzania parkiem biurowym i coworkingiem](ch0375.md) | przetłumaczony |
+| 376 | [Kojarzenie par dla osób w średnim i starszym wieku](ch0376.md) | przetłumaczony |
+| 377 | [Narzędzie do zarządzania niszową społecznością](ch0377.md) | przetłumaczony |
+| 378 | [SaaS dla grupowych zakupów świeżej żywności w sąsiedztwie](ch0378.md) | przetłumaczony |
+| 379 | [Narzędzie do organizacji wesel](ch0379.md) | przetłumaczony |
+| 380 | [Branżowy SaaS dla salonów dla zwierząt i salonów paznokci](ch0380.md) | przetłumaczony |
+| 381 | [Lokalne pozyskiwanie klientów dla sklepów stacjonarnych](ch0381.md) | przetłumaczony |
+| 382 | [Tanie wdrożenia IoT w małych firmach](ch0382.md) | przetłumaczony |
+| 383 | [Wspólne prowadzenie gier niezależnych i mini-gier jako aktywów](ch0383.md) | przetłumaczony |
+| 384 | [Asystent dystrybucji krótkich seriali](ch0384.md) | przetłumaczony |
+| 385 | [Generator wideo z fragmentów powieści](ch0385.md) | przetłumaczony |
+| 386 | [Mini-aplikacja z poradnikami i rankingami do gier](ch0386.md) | przetłumaczony |
 | 387 | [Lokalizacja krótkich seriali przez AI na rynki zagraniczne](ch0387.md) | przetłumaczony |
 | 388 | [Przemysłowe tłumaczenie powieści internetowych przez AI](ch0388.md) | przetłumaczony |
 | 389 | [Narzędzie do lokalizacji gier na wiele języków](ch0389.md) | przetłumaczony |
@@ -394,31 +394,31 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 392 | [Mapa coworkingów dla cyfrowych nomadów](ch0392.md) | przetłumaczony |
 | 393 | [Dziennik emocji z AI](ch0393.md) | przetłumaczony |
 | 394 | [Trener kariery AI i symulator rozmów kwalifikacyjnych](ch0394.md) | przetłumaczony |
-| 395 | Zestaw narzędzi automatyzacji dla solo-przedsiębiorców | w kolejce |
-| 396 | Panel dla właścicieli aut elektrycznych | w kolejce |
-| 397 | SaaS IoT do zarządzania automatami samoobsługowymi | w kolejce |
-| 398 | Proste testowanie strategii inwestycyjnych i alerty | w kolejce |
-| 399 | Skrypt monitorujący hity sprzedażowe w TikTok Shop | w kolejce |
-| 400 | Narzędzie do rozliczeń pracy dorywczej pracowników fizycznych | w kolejce |
-| 401 | Produkcja dźwięków AI wspierających skupienie | w kolejce |
-| 402 | System ochrony praw autorskich twórców w całej sieci | w kolejce |
-| 403 | Asystent AI do publikowania wideo na wielu platformach | w kolejce |
-| 404 | Radar danych o kampaniach z influencerami | w kolejce |
-| 405 | Skrypty do automatycznej gry i zbierania zasobów w wybranych grach | w kolejce |
-| 406 | Panel aktywów Web3 i narzędzie do rozliczeń | w kolejce |
-| 407 | Wywiadownia talentów w branżach | w kolejce |
-| 408 | SaaS do automatyzacji finansów freelancerów | w kolejce |
-| 409 | Robot AI do przeglądu umów | w kolejce |
-| 410 | Proste alerty z rynku akcji | w kolejce |
-| 411 | Automatyczne dopasowywanie dotacji i ulg dla firm technologicznych | w kolejce |
-| 412 | Analiza biznesplanów i skaner konkurencji | w kolejce |
-| 413 | Prosty system zarządzania udziałami (cap table) | w kolejce |
-| 414 | Zabezpieczenie przed kradzieżą i śledzenie skuterów elektrycznych | w kolejce |
-| 415 | Bot do wyłapywania okazji na platformach z rzeczami używanymi | w kolejce |
-| 416 | Monitoring cen kolekcjonerskich zabawek i wycena na rynku wtórnym | w kolejce |
-| 417 | Plan opieki i panel zdrowia zwierzęcia | w kolejce |
-| 418 | Wtyczka do skanowania smart kontraktów Web3 | w kolejce |
-| 419 | SaaS do zarządzania czytelniami i salami nauki | w kolejce |
+| 395 | [Zestaw narzędzi automatyzacji dla solo-przedsiębiorców](ch0395.md) | przetłumaczony |
+| 396 | [Panel dla właścicieli aut elektrycznych](ch0396.md) | przetłumaczony |
+| 397 | [SaaS IoT do zarządzania automatami samoobsługowymi](ch0397.md) | przetłumaczony |
+| 398 | [Proste testowanie strategii inwestycyjnych i alerty](ch0398.md) | przetłumaczony |
+| 399 | [Skrypt monitorujący hity sprzedażowe w TikTok Shop](ch0399.md) | przetłumaczony |
+| 400 | [Narzędzie do rozliczeń pracy dorywczej pracowników fizycznych](ch0400.md) | przetłumaczony |
+| 401 | [Produkcja dźwięków AI wspierających skupienie](ch0401.md) | przetłumaczony |
+| 402 | [System ochrony praw autorskich twórców w całej sieci](ch0402.md) | przetłumaczony |
+| 403 | [Asystent AI do publikowania wideo na wielu platformach](ch0403.md) | przetłumaczony |
+| 404 | [Radar danych o kampaniach z influencerami](ch0404.md) | przetłumaczony |
+| 405 | [Skrypty do automatycznej gry i zbierania zasobów w wybranych grach](ch0405.md) | przetłumaczony |
+| 406 | [Panel aktywów Web3 i narzędzie do rozliczeń](ch0406.md) | przetłumaczony |
+| 407 | [Wywiadownia talentów w branżach](ch0407.md) | przetłumaczony |
+| 408 | [SaaS do automatyzacji finansów freelancerów](ch0408.md) | przetłumaczony |
+| 409 | [Robot AI do przeglądu umów](ch0409.md) | przetłumaczony |
+| 410 | [Proste alerty z rynku akcji](ch0410.md) | przetłumaczony |
+| 411 | [Automatyczne dopasowywanie dotacji i ulg dla firm technologicznych](ch0411.md) | przetłumaczony |
+| 412 | [Analiza biznesplanów i skaner konkurencji](ch0412.md) | przetłumaczony |
+| 413 | [Prosty system zarządzania udziałami (cap table)](ch0413.md) | przetłumaczony |
+| 414 | [Zabezpieczenie przed kradzieżą i śledzenie skuterów elektrycznych](ch0414.md) | przetłumaczony |
+| 415 | [Bot do wyłapywania okazji na platformach z rzeczami używanymi](ch0415.md) | przetłumaczony |
+| 416 | [Monitoring cen kolekcjonerskich zabawek i wycena na rynku wtórnym](ch0416.md) | przetłumaczony |
+| 417 | [Plan opieki i panel zdrowia zwierzęcia](ch0417.md) | przetłumaczony |
+| 418 | [Wtyczka do skanowania smart kontraktów Web3](ch0418.md) | przetłumaczony |
+| 419 | [SaaS do zarządzania czytelniami i salami nauki](ch0419.md) | przetłumaczony |
 | 420 | Organizacja ostatniego etapu dostaw jedzenia na kampusie | w kolejce |
 | 421 | Filtry anime AI i API do przeróbek treści | w kolejce |
 | 422 | System kolejek i dobierania graczy do gier planszowych i escape roomów | w kolejce |
