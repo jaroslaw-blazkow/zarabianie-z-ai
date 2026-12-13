@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 306 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 344 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -269,16 +269,16 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 267 | [Wycena obligacji i zarządzanie ryzykiem (sieci grafowe czasoprzestrzenne)](ch0267.md) | przetłumaczony |
 | 268 | [Agent handlu wysokiej częstotliwości na kontraktach terminowych](ch0268.md) | przetłumaczony |
 | 269 | [System zapobiegania włamaniom na eBPF](ch0269.md) | przetłumaczony |
-| 270 | Asystent bezpieczeństwa SOAR z LLM | w kolejce |
-| 271 | Silnik alfa oparty na analizie ofert pracy | w kolejce |
-| 272 | Protokół społecznościowych zwrotów w tokenach | w kolejce |
-| 273 | Platforma eksportu dla producentów zintegrowana z ERP | w kolejce |
-| 274 | Cyfrowy salon fryzjerski w sąsiedztwie | w kolejce |
-| 275 | Samorozwijający się wirtualny idol z RAG | w kolejce |
-| 276 | Cyfrowa tablica wyników wspinaczki z rozpoznawaniem pozy | w kolejce |
-| 277 | Platforma okularów AR z SLAM i kontekstowym RAG | w kolejce |
-| 278 | Orkiestracja różnorodnych robotów (ROS) | w kolejce |
-| 279 | Zarządzanie łańcuchem chłodniczym gotowych dań z IoT | w kolejce |
+| 270 | [Asystent bezpieczeństwa SOAR z LLM](ch0270.md) | przetłumaczony |
+| 271 | [Silnik alfa oparty na analizie ofert pracy](ch0271.md) | przetłumaczony |
+| 272 | [Protokół społecznościowych zwrotów w tokenach](ch0272.md) | przetłumaczony |
+| 273 | [Platforma eksportu dla producentów zintegrowana z ERP](ch0273.md) | przetłumaczony |
+| 274 | [Cyfrowy salon fryzjerski w sąsiedztwie](ch0274.md) | przetłumaczony |
+| 275 | [Samorozwijający się wirtualny idol z RAG](ch0275.md) | przetłumaczony |
+| 276 | [Cyfrowa tablica wyników wspinaczki z rozpoznawaniem pozy](ch0276.md) | przetłumaczony |
+| 277 | [Platforma okularów AR z SLAM i kontekstowym RAG](ch0277.md) | przetłumaczony |
+| 278 | [Orkiestracja różnorodnych robotów (ROS)](ch0278.md) | przetłumaczony |
+| 279 | [Zarządzanie łańcuchem chłodniczym gotowych dań z IoT](ch0279.md) | przetłumaczony |
 | 280 | [Obrona reputacji przed atakami w sieci](ch0280.md) | przetłumaczony |
 | 281 | [Platforma współpracy naukowej w AI ze śledzeniem eksperymentów](ch0281.md) | przetłumaczony |
 | 282 | [Arbitraż wiadomości giełdowych przez odkrywanie przyczynowości](ch0282.md) | przetłumaczony |
@@ -290,16 +290,16 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 288 | [Prognoza przychodów i wybór lokalizacji fast foodu z danych przestrzennych](ch0288.md) | przetłumaczony |
 | 289 | [Wyszukiwarka ukrytych rabatów](ch0289.md) | przetłumaczony |
 | 290 | [Wspólne tworzenie muzyki i motywacja przez prawa autorskie](ch0290.md) | przetłumaczony |
-| 291 | Udziały w prawach do muzyki i płynność przez DeFi | w kolejce |
-| 292 | Generatywny planer wyjazdów integracyjnych | w kolejce |
-| 293 | Depozyt płatności za organizację wesel na smart kontraktach | w kolejce |
-| 294 | Profesjonalne zdjęcia do dokumentów z AI | w kolejce |
-| 295 | Platforma arbitrażu treści i konwersji z agentami LLM | w kolejce |
-| 296 | Dynamiczne ceny i ruch w atrakcjach turystycznych | w kolejce |
-| 297 | Weryfikowalny katalog wiarygodności firm B2B | w kolejce |
-| 298 | Wyszukiwarka kandydatów dla headhunterów (LLM i grafy) | w kolejce |
-| 299 | Obsługa klienta z wieloma agentami i RAG | w kolejce |
-| 300 | Cyfrowy bliźniak łańcucha chłodniczego dla przemysłu | w kolejce |
+| 291 | [Udziały w prawach do muzyki i płynność przez DeFi](ch0291.md) | przetłumaczony |
+| 292 | [Generatywny planer wyjazdów integracyjnych](ch0292.md) | przetłumaczony |
+| 293 | [Depozyt płatności za organizację wesel na smart kontraktach](ch0293.md) | przetłumaczony |
+| 294 | [Profesjonalne zdjęcia do dokumentów z AI](ch0294.md) | przetłumaczony |
+| 295 | [Platforma arbitrażu treści i konwersji z agentami LLM](ch0295.md) | przetłumaczony |
+| 296 | [Dynamiczne ceny i ruch w atrakcjach turystycznych](ch0296.md) | przetłumaczony |
+| 297 | [Weryfikowalny katalog wiarygodności firm B2B](ch0297.md) | przetłumaczony |
+| 298 | [Wyszukiwarka kandydatów dla headhunterów (LLM i grafy)](ch0298.md) | przetłumaczony |
+| 299 | [Obsługa klienta z wieloma agentami i RAG](ch0299.md) | przetłumaczony |
+| 300 | [Cyfrowy bliźniak łańcucha chłodniczego dla przemysłu](ch0300.md) | przetłumaczony |
 | 301 | Inkubator z automatyczną analizą due diligence startupów AI | w kolejce |
 | 302 | [Standaryzacja sieci kawiarni specialty](ch0302.md) | przetłumaczony |
 | 303 | [Platforma prognoz dla franczyzy napojów](ch0303.md) | przetłumaczony |
@@ -312,29 +312,29 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 310 | [Platforma dostarczania VR z chmurami punktów 6DOF](ch0310.md) | przetłumaczony |
 | 311 | [Protokół rozwoju i zarządzania marką fanów (DAO)](ch0311.md) | przetłumaczony |
 | 312 | [Zarządzanie ryzykiem wyceny spółek z analizą nastrojów](ch0312.md) | przetłumaczony |
-| 313 | Zabawki kolekcjonerskie łączące świat fizyczny i cyfrowy (NFC) | w kolejce |
-| 314 | Bezpieczna społeczność LGBTQ+ z ochroną tożsamości | w kolejce |
-| 315 | Społeczność „dziennika zdrowia” zwierząt z rozpoznawaniem pozy | w kolejce |
-| 316 | Lokalny hub usług z potwierdzaniem bliskości | w kolejce |
-| 317 | Tożsamość gracza i zarządzanie gildią między łańcuchami | w kolejce |
-| 318 | Wieloagentowy optymalizator planów podróży | w kolejce |
-| 319 | Społeczność strategii inwestycyjnych z wyjaśnialnym AI | w kolejce |
-| 320 | Wirtualna przymierzalnia i inteligentna szafa z AI | w kolejce |
-| 321 | Protokół wynagradzania artystów przez fanów z odciskiem audio | w kolejce |
+| 313 | [Zabawki kolekcjonerskie łączące świat fizyczny i cyfrowy (NFC)](ch0313.md) | przetłumaczony |
+| 314 | [Bezpieczna społeczność LGBTQ+ z ochroną tożsamości](ch0314.md) | przetłumaczony |
+| 315 | [Społeczność „dziennika zdrowia” zwierząt z rozpoznawaniem pozy](ch0315.md) | przetłumaczony |
+| 316 | [Lokalny hub usług z potwierdzaniem bliskości](ch0316.md) | przetłumaczony |
+| 317 | [Tożsamość gracza i zarządzanie gildią między łańcuchami](ch0317.md) | przetłumaczony |
+| 318 | [Wieloagentowy optymalizator planów podróży](ch0318.md) | przetłumaczony |
+| 319 | [Społeczność strategii inwestycyjnych z wyjaśnialnym AI](ch0319.md) | przetłumaczony |
+| 320 | [Wirtualna przymierzalnia i inteligentna szafa z AI](ch0320.md) | przetłumaczony |
+| 321 | [Protokół wynagradzania artystów przez fanów z odciskiem audio](ch0321.md) | przetłumaczony |
 | 322 | Przewidywanie viralowych krótkich wideo | w kolejce |
 | 323 | [Społeczność kierowców z cyfrowym bliźniakiem stanu auta (OBD-II)](ch0323.md) | przetłumaczony |
 | 324 | [Dopasowywanie w aplikacji randkowej na grafie preferencji](ch0324.md) | przetłumaczony |
 | 325 | [Dynamiczna organizacja wspólnych kolacji w mieście](ch0325.md) | przetłumaczony |
 | 326 | [Mapa cery dla branży kosmetycznej z segmentacją AI](ch0326.md) | przetłumaczony |
-| 327 | Protokół zaufania i rozliczeń w pracy dorywczej | w kolejce |
-| 328 | Ekosystem kampusu z uczeniem federacyjnym i ochroną prywatności | w kolejce |
-| 329 | Cyfrowy bliźniak mieszkania do projektowania i zakupów grupowych (3DGS) | w kolejce |
-| 330 | Interaktywna piaskownica do popularyzacji nauki | w kolejce |
-| 331 | Dane o chorobach rzadkich i badania naukowe z ochroną prywatności | w kolejce |
-| 332 | Społecznościowy e-commerce typu headless na grafach | w kolejce |
-| 333 | Rynek przeglądów kodu i „umiejętności jako aktywa” z audytem AI | w kolejce |
-| 334 | Handel przedmiotami między grami | w kolejce |
-| 335 | Platforma rzeczy używanych z oceną stanu przez AI i dynamiczną ceną | w kolejce |
+| 327 | [Protokół zaufania i rozliczeń w pracy dorywczej](ch0327.md) | przetłumaczony |
+| 328 | [Ekosystem kampusu z uczeniem federacyjnym i ochroną prywatności](ch0328.md) | przetłumaczony |
+| 329 | [Cyfrowy bliźniak mieszkania do projektowania i zakupów grupowych (3DGS)](ch0329.md) | przetłumaczony |
+| 330 | [Interaktywna piaskownica do popularyzacji nauki](ch0330.md) | przetłumaczony |
+| 331 | [Dane o chorobach rzadkich i badania naukowe z ochroną prywatności](ch0331.md) | przetłumaczony |
+| 332 | [Społecznościowy e-commerce typu headless na grafach](ch0332.md) | przetłumaczony |
+| 333 | [Rynek przeglądów kodu i „umiejętności jako aktywa” z audytem AI](ch0333.md) | przetłumaczony |
+| 334 | [Handel przedmiotami między grami](ch0334.md) | przetłumaczony |
+| 335 | [Platforma rzeczy używanych z oceną stanu przez AI i dynamiczną ceną](ch0335.md) | przetłumaczony |
 | 336 | CTF jako usługa i platforma bug bounty | w kolejce |
 | 337 | Platforma cyfrowego due diligence startupów AI | w kolejce |
 | 338 | Rozliczenia w międzynarodowym łańcuchu dostaw z dowodami ZK | w kolejce |
