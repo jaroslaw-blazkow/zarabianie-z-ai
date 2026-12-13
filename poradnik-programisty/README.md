@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 347 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 348 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -336,7 +336,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 334 | [Handel przedmiotami między grami](ch0334.md) | przetłumaczony |
 | 335 | [Platforma rzeczy używanych z oceną stanu przez AI i dynamiczną ceną](ch0335.md) | przetłumaczony |
 | 336 | [CTF jako usługa i platforma bug bounty](ch0336.md) | przetłumaczony |
-| 337 | Platforma cyfrowego due diligence startupów AI | w kolejce |
+| 337 | [Platforma cyfrowego due diligence startupów AI](ch0337.md) | przetłumaczony |
 | 338 | Rozliczenia w międzynarodowym łańcuchu dostaw z dowodami ZK | w kolejce |
 | 339 | Platforma oznaczania danych RLHF i dystrybucji modeli | w kolejce |
 | 340 | Zarządzanie marką gwiazdy i biblioteką praw autorskich (DAO) | w kolejce |
