@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 419 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 420 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -419,7 +419,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 417 | [Plan opieki i panel zdrowia zwierzęcia](ch0417.md) | przetłumaczony |
 | 418 | [Wtyczka do skanowania smart kontraktów Web3](ch0418.md) | przetłumaczony |
 | 419 | [SaaS do zarządzania czytelniami i salami nauki](ch0419.md) | przetłumaczony |
-| 420 | Organizacja ostatniego etapu dostaw jedzenia na kampusie | w kolejce |
+| 420 | [Organizacja ostatniego etapu dostaw jedzenia na kampusie](ch0420.md) | przetłumaczony |
 | 421 | Filtry anime AI i API do przeróbek treści | w kolejce |
 | 422 | System kolejek i dobierania graczy do gier planszowych i escape roomów | w kolejce |
 | 423 | Radar różnic cenowych elektroniki | w kolejce |
