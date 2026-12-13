@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 420 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 437 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -420,23 +420,23 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 418 | [Wtyczka do skanowania smart kontraktów Web3](ch0418.md) | przetłumaczony |
 | 419 | [SaaS do zarządzania czytelniami i salami nauki](ch0419.md) | przetłumaczony |
 | 420 | [Organizacja ostatniego etapu dostaw jedzenia na kampusie](ch0420.md) | przetłumaczony |
-| 421 | Filtry anime AI i API do przeróbek treści | w kolejce |
-| 422 | System kolejek i dobierania graczy do gier planszowych i escape roomów | w kolejce |
-| 423 | Radar różnic cenowych elektroniki | w kolejce |
-| 424 | Platforma cyfrowa dla klubów gier fabularnych | w kolejce |
-| 425 | Interaktywna ściana i zamawianie w barze | w kolejce |
-| 426 | Diagnoza dokumentów aplikacyjnych AI i zarządzanie rekrutacją na studia zagraniczne | w kolejce |
-| 427 | Subskrypcja kawy z profilem smaku | w kolejce |
-| 428 | Linia produkcyjna komiksów wideo z AI | w kolejce |
-| 429 | „Sprzedawca wody” w łańcuchu robotyki: dane symulacyjne, oznaczanie i komponenty | w kolejce |
-| 430 | Cyfrowy ośrodek opieki poporodowej | w kolejce |
-| 431 | Ekonomia zwierząt: inteligentne karmniki, obroże na zamówienie i klub członkowski | w kolejce |
-| 432 | Tokenizacja aktywów (RWA) i cyfrowy dolar: „opłata za przejście” w finansach Web3 | w kolejce |
-| 433 | „Arbitraż czasoprzestrzenny” rzeczy używanych: eksport do Afryki | w kolejce |
-| 434 | „Stacja przesiadkowa” ery dużych modeli: agregacja API i rozliczenia dla firm | w kolejce |
-| 435 | „Wykończeniowiec” dużych modeli: wdrożenia prywatne i agenci na zamówienie | w kolejce |
-| 436 | „Dostawca paliwa” ery AI: sprzedaż danych treningowych | w kolejce |
-| 437 | „Dźwignia ludzka” oznaczania danych: platforma crowdsourcingu | w kolejce |
+| 421 | [Filtry anime AI i API do przeróbek treści](ch0421.md) | przetłumaczony |
+| 422 | [System kolejek i dobierania graczy do gier planszowych i escape roomów](ch0422.md) | przetłumaczony |
+| 423 | [Radar różnic cenowych elektroniki](ch0423.md) | przetłumaczony |
+| 424 | [Platforma cyfrowa dla klubów gier fabularnych](ch0424.md) | przetłumaczony |
+| 425 | [Interaktywna ściana i zamawianie w barze](ch0425.md) | przetłumaczony |
+| 426 | [Diagnoza dokumentów aplikacyjnych AI i zarządzanie rekrutacją na studia zagraniczne](ch0426.md) | przetłumaczony |
+| 427 | [Subskrypcja kawy z profilem smaku](ch0427.md) | przetłumaczony |
+| 428 | [Linia produkcyjna komiksów wideo z AI](ch0428.md) | przetłumaczony |
+| 429 | [„Sprzedawca wody” w łańcuchu robotyki: dane symulacyjne, oznaczanie i komponenty](ch0429.md) | przetłumaczony |
+| 430 | [Cyfrowy ośrodek opieki poporodowej](ch0430.md) | przetłumaczony |
+| 431 | [Ekonomia zwierząt: inteligentne karmniki, obroże na zamówienie i klub członkowski](ch0431.md) | przetłumaczony |
+| 432 | [Tokenizacja aktywów (RWA) i cyfrowy dolar: „opłata za przejście” w finansach Web3](ch0432.md) | przetłumaczony |
+| 433 | [„Arbitraż czasoprzestrzenny” rzeczy używanych: eksport do Afryki](ch0433.md) | przetłumaczony |
+| 434 | [„Stacja przesiadkowa” ery dużych modeli: agregacja API i rozliczenia dla firm](ch0434.md) | przetłumaczony |
+| 435 | [„Wykończeniowiec” dużych modeli: wdrożenia prywatne i agenci na zamówienie](ch0435.md) | przetłumaczony |
+| 436 | [„Dostawca paliwa” ery AI: sprzedaż danych treningowych](ch0436.md) | przetłumaczony |
+| 437 | [„Dźwignia ludzka” oznaczania danych: platforma crowdsourcingu](ch0437.md) | przetłumaczony |
 | 438 | „Siewca” dużych modeli: kanały w social media i ruch do aplikacji AI | w kolejce |
 | 439 | IDE nowej generacji z AI i globalne subskrypcje | w kolejce |
 | 440 | „Złote oko” na brzegu sieci: urządzenia z YOLO i ostrzeganie w zakładach | w kolejce |
