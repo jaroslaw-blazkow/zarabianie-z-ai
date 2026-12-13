@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 344 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 347 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -300,7 +300,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 298 | [Wyszukiwarka kandydatów dla headhunterów (LLM i grafy)](ch0298.md) | przetłumaczony |
 | 299 | [Obsługa klienta z wieloma agentami i RAG](ch0299.md) | przetłumaczony |
 | 300 | [Cyfrowy bliźniak łańcucha chłodniczego dla przemysłu](ch0300.md) | przetłumaczony |
-| 301 | Inkubator z automatyczną analizą due diligence startupów AI | w kolejce |
+| 301 | [Inkubator z automatyczną analizą due diligence startupów AI](ch0301.md) | przetłumaczony |
 | 302 | [Standaryzacja sieci kawiarni specialty](ch0302.md) | przetłumaczony |
 | 303 | [Platforma prognoz dla franczyzy napojów](ch0303.md) | przetłumaczony |
 | 304 | [Wieloagentowa platforma analiz inwestycyjnych](ch0304.md) | przetłumaczony |
@@ -321,7 +321,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 319 | [Społeczność strategii inwestycyjnych z wyjaśnialnym AI](ch0319.md) | przetłumaczony |
 | 320 | [Wirtualna przymierzalnia i inteligentna szafa z AI](ch0320.md) | przetłumaczony |
 | 321 | [Protokół wynagradzania artystów przez fanów z odciskiem audio](ch0321.md) | przetłumaczony |
-| 322 | Przewidywanie viralowych krótkich wideo | w kolejce |
+| 322 | [Przewidywanie viralowych krótkich wideo](ch0322.md) | przetłumaczony |
 | 323 | [Społeczność kierowców z cyfrowym bliźniakiem stanu auta (OBD-II)](ch0323.md) | przetłumaczony |
 | 324 | [Dopasowywanie w aplikacji randkowej na grafie preferencji](ch0324.md) | przetłumaczony |
 | 325 | [Dynamiczna organizacja wspólnych kolacji w mieście](ch0325.md) | przetłumaczony |
@@ -335,7 +335,7 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 333 | [Rynek przeglądów kodu i „umiejętności jako aktywa” z audytem AI](ch0333.md) | przetłumaczony |
 | 334 | [Handel przedmiotami między grami](ch0334.md) | przetłumaczony |
 | 335 | [Platforma rzeczy używanych z oceną stanu przez AI i dynamiczną ceną](ch0335.md) | przetłumaczony |
-| 336 | CTF jako usługa i platforma bug bounty | w kolejce |
+| 336 | [CTF jako usługa i platforma bug bounty](ch0336.md) | przetłumaczony |
 | 337 | Platforma cyfrowego due diligence startupów AI | w kolejce |
 | 338 | Rozliczenia w międzynarodowym łańcuchu dostaw z dowodami ZK | w kolejce |
 | 339 | Platforma oznaczania danych RLHF i dystrybucji modeli | w kolejce |
