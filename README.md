@@ -6,7 +6,7 @@
 
 | Folder | Zawartość |
 | --- | --- |
-| [poradnik-programisty/](poradnik-programisty/README.md) | „Poradnik dodatkowego dochodu dla programistów”: 444 rozdziały z pomysłami na biznes (spis treści ze statusem tłumaczenia) |
+| [poradnik-programisty/](poradnik-programisty/README.md) | „Poradnik dodatkowego dochodu dla programistów”: 444 rozdziały z pomysłami na biznes (pełny spis treści) |
 | [rozterki-zalozycieli/](rozterki-zalozycieli/README.md) | „Rozterki założycieli na wczesnym etapie”: 70 pytań i odpowiedzi o startupach oraz lista zasobów |
 | [ZMIANY.md](ZMIANY.md) | Co zmieniono względem oryginału |
 

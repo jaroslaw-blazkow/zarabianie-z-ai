@@ -1,6 +1,6 @@
 # Poradnik dodatkowego dochodu dla programistów
 
-Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 437 z 444.
+Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135). Przetłumaczono: 444 z 444.
 
 | Nr | Tytuł | Status |
 | --- | --- | --- |
@@ -437,14 +437,14 @@ Spis 444 rozdziałów oryginału (numeracja z luką: brak m.in. 12, 13, 44, 135)
 | 435 | [„Wykończeniowiec” dużych modeli: wdrożenia prywatne i agenci na zamówienie](ch0435.md) | przetłumaczony |
 | 436 | [„Dostawca paliwa” ery AI: sprzedaż danych treningowych](ch0436.md) | przetłumaczony |
 | 437 | [„Dźwignia ludzka” oznaczania danych: platforma crowdsourcingu](ch0437.md) | przetłumaczony |
-| 438 | „Siewca” dużych modeli: kanały w social media i ruch do aplikacji AI | w kolejce |
-| 439 | IDE nowej generacji z AI i globalne subskrypcje | w kolejce |
-| 440 | „Złote oko” na brzegu sieci: urządzenia z YOLO i ostrzeganie w zakładach | w kolejce |
-| 441 | „Handlarz mocą obliczeniową”: własne klastry GPU i wynajem | w kolejce |
-| 442 | „Kontroler jakości” dużych modeli: testy GPU, modyfikacje pamięci i stabilność | w kolejce |
+| 438 | [„Siewca” dużych modeli: kanały w social media i ruch do aplikacji AI](ch0438.md) | przetłumaczony |
+| 439 | [IDE nowej generacji z AI i globalne subskrypcje](ch0439.md) | przetłumaczony |
+| 440 | [„Złote oko” na brzegu sieci: urządzenia z YOLO i ostrzeganie w zakładach](ch0440.md) | przetłumaczony |
+| 441 | [„Handlarz mocą obliczeniową”: własne klastry GPU i wynajem](ch0441.md) | przetłumaczony |
+| 442 | [„Kontroler jakości” dużych modeli: testy GPU, modyfikacje pamięci i stabilność](ch0442.md) | przetłumaczony |
 | 443 | [„Redaktor” fabryki treści: narzędzie AI do tekstów i grafik w subskrypcji](ch0443.md) | przetłumaczony |
 | 444 | [„Elektryk na wezwanie” ery AI: instalacja OpenClaw i Claude Code dla klientów](ch0444.md) | przetłumaczony |
 | 445 | [Cyfrowy spedytor: serwis spedycji międzynarodowej](ch0445.md) | przetłumaczony |
 | 446 | [Ekspert od kampanii z AI: agenci w zagranicznych API reklamowych](ch0446.md) | przetłumaczony |
-| 447 | Stacja przesiadkowa dużych modeli: agregacja i dystrybucja API AI | w kolejce |
-| 448 | Agent programistyczny w terminalu: lokalne narzędzie CLI do programowania z AI | w kolejce |
+| 447 | [Stacja przesiadkowa dużych modeli: agregacja i dystrybucja API AI](ch0447.md) | przetłumaczony |
+| 448 | [Agent programistyczny w terminalu: lokalne narzędzie CLI do programowania z AI](ch0448.md) | przetłumaczony |

@@ -11,3 +11,8 @@ Ta wersja jest tłumaczeniem na język polski z adaptacją repozytorium [Xiaomin
 - Pliki README_en/jp/kr, CLAUDE.md, DATA_UPDATE.md i arkusz stylów nie zostały przeniesione.
 
 Stan prawny i kwoty: grudzień 2026 r. Teksty nie stanowią porady prawnej, podatkowej ani inwestycyjnej.
+
+## Jak powstało tłumaczenie
+Tłumaczenie i adaptację wykonano z pomocą AI (Claude) według wspólnych zasad stylu, a następnie sprawdzono automatycznie (kompletność plików, brak pozostałości tekstu chińskiego, działające linki). Treść nie była w całości redagowana przez człowieka. Liczby po przeliczeniu z juanów i uwagi o polskich przepisach są orientacyjne — przed wykorzystaniem w biznesie sprawdź je u źródła.
+
+W kilku rozdziałach celowo zostawiono chińskie nazwy w nawiasach (nazwy platform, egzaminów), zawsze z wyjaśnieniem.
