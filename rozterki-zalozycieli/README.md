@@ -8,20 +8,20 @@ Poniżej polecane książki, filmy, kursy i narzędzia, które pomogą zbudować
 - **[Cytaty, doświadczenia i filmy założycieli startupów](http://www.blockshelf.com/)**
   Zbiór najważniejszych lekcji i inspiracji z drogi przedsiębiorcy.
 
-- **[Od zera do jedynki](https://www.amazon.com/dp/0804139296)** (Peter Thiel)
-  Jak tworzyć firmy, jakich jeszcze nie było. Wydanie polskie: „Zero to one”, Wydawnictwo Studio Emka.
+- **[Zero to one](https://www.amazon.com/dp/0804139296)** (Peter Thiel)
+  Jak tworzyć firmy, jakich jeszcze nie było. Wydanie polskie: „Zero to one. Notatki o start-upach, czyli jak budować przyszłość”, MT Biznes.
 
-- **[Skuszeni. Jak tworzyć produkty kształtujące nawyki](https://www.amazon.com/dp/1591847788)** (Nir Eyal)
+- **[Skuszeni. Jak tworzyć produkty kształtujące nawyki konsumenckie](https://www.amazon.com/dp/1591847788)** (Nir Eyal)
   Jak projektować produkty, od których trudno się oderwać.
 
 - **[Metoda Lean Startup](https://www.amazon.com/dp/B004J4XGN6)** (Eric Ries)
-  Lektura obowiązkowa: podstawy szczupłego budowania firmy.
+  Lektura obowiązkowa: podstawy budowania firmy metodą lean.
 
 - **[Tworzenie modeli biznesowych](https://www.amazon.com/dp/B00BD6RFFS)** (Alexander Osterwalder)
   Sukces dzięki innowacyjnemu modelowi biznesowemu.
 
 - **[Podręcznik startupu](https://www.amazon.com/dp/B009UMTMKS)** (Steve Blank)
-  Praktyczne dobre praktyki budowania startupu.
+  Sprawdzone praktyki budowania startupu krok po kroku.
 
 - **[The Founder's Dilemmas](https://www.amazon.com/dp/B007AIXKUM)** (Noam Wasserman)
   Najczęstsze błędne decyzje założycieli i jak ich unikać.
