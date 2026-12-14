@@ -13,6 +13,6 @@ Ta wersja jest tłumaczeniem na język polski z adaptacją repozytorium [Xiaomin
 Stan prawny i kwoty: grudzień 2026 r. Teksty nie stanowią porady prawnej, podatkowej ani inwestycyjnej.
 
 ## Jak powstało tłumaczenie
-Tłumaczenie i adaptację wykonano z pomocą AI (Claude) według wspólnych zasad stylu, a następnie sprawdzono automatycznie (kompletność plików, brak pozostałości tekstu chińskiego, działające linki). Treść nie była w całości redagowana przez człowieka. Liczby po przeliczeniu z juanów i uwagi o polskich przepisach są orientacyjne — przed wykorzystaniem w biznesie sprawdź je u źródła.
+Tłumaczenie i adaptację wykonano z pomocą AI (Claude) według wspólnych zasad stylu, a następnie sprawdzono automatycznie (kompletność plików, brak pozostałości tekstu chińskiego, działające linki). Następnie cały tekst przeszedł drugi przegląd (język, spójność terminów i nagłówków, poprawki błędów rachunkowych z oryginału) z dopasowaniem kwot do realiów polskich 2026 r.: nierealne po przeliczeniu płace, czynsze i ceny usług zastąpiono polskimi przedziałami, a modele opłacalne tylko przy chińskich kosztach oznaczono uwagą. Treść nie była w całości redagowana przez człowieka. Liczby po przeliczeniu z juanów i uwagi o polskich przepisach są orientacyjne — przed wykorzystaniem w biznesie sprawdź je u źródła.
 
 W kilku rozdziałach celowo zostawiono chińskie nazwy w nawiasach (nazwy platform, egzaminów), zawsze z wyjaśnieniem.
